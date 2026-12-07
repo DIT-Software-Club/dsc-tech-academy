@@ -1,53 +1,60 @@
-# Learning Session Template
+# Lesson Structure Reference — Content Maintainers
 
-Use this structure to study a topic. Each published session should give you enough information to understand the concepts, follow examples and practise independently.
+<em>This file is an internal authoring reference. It is not a lesson and is not part of the learner study sequence.</em>
 
-## 1. Session overview
-What the topic covers, why it matters and where it fits in the module.
+Use this structure when preparing a new learner-facing lesson. Published lessons should speak directly to the learner and provide enough explanation and practical guidance for independent study.
+
+## 1. Lesson overview
+Explain what the topic covers, why it matters and where it fits in the learning path.
 
 ## 2. Learning objectives
-What you should be able to explain, compare, implement, test, diagnose or justify by the end.
+State observable abilities the learner should demonstrate: explain, compare, implement, test, diagnose or justify.
 
 ## 3. Prerequisites
-Knowledge and tools you need before starting. If a prerequisite is unfamiliar, review the linked explanation first.
+List the knowledge and tools needed before starting. Link to explanations for prerequisites that may be unfamiliar.
 
 ## 4. Key terminology
-Definitions of essential terms, including abbreviations and technical meanings.
+Define essential terms, abbreviations and technical meanings before using them in detailed explanations.
 
 ## 5. Core concepts
-For each concept: what it is, why it exists, how it works, when it is useful, its limitations and how it relates to other concepts.
+Give each important concept its own clearly labelled subsection. Explain its meaning, purpose, mechanism, use cases, limitations and relationship to other concepts.
 
 ## 6. How it works
-Mechanisms, workflows, data flow or architecture, supported by labelled diagrams where useful.
+Explain mechanisms, workflows, data flow or architecture step by step. Include labelled diagrams where they improve understanding.
 
 ## 7. Examples and applications
-Realistic examples that show how the concept is used. Assumptions should be clearly identified.
+Use realistic examples. State assumptions and explain what each example demonstrates.
 
-## 8. Demonstration
-Reproducible steps. Code and commands should include purpose, prerequisites, instructions, expected output and relevant failure cases.
+## 8. Demonstrations
+Make demonstrations reproducible. Code and commands should include purpose, prerequisites, instructions, expected output and relevant failure cases.
 
 ## 9. Guided practical work
-Objective, prerequisites, environment, ordered steps, expected result, verification and safety/cleanup notes.
+State the objective, prerequisites, environment, ordered steps, expected result, verification method and safety/cleanup notes.
 
 ## 10. Exercises
-Foundation, intermediate and advanced challenges so you can practise at an appropriate level.
+Include foundation, intermediate and advanced challenges where appropriate. Provide enough information for learners to attempt each task independently.
 
 ## 11. Common mistakes and troubleshooting
-Symptoms, likely causes, diagnostic steps and safe ways to resolve problems.
+Describe symptoms, likely causes, diagnostic steps and safe ways to resolve problems.
 
 ## 12. Best practices and security
-Relevant guidance for maintainability, accessibility, privacy, safety and security.
+Explain relevant maintainability, accessibility, privacy, safety and security considerations.
 
 ## 13. Assignment and self-assessment
-Deliverables, constraints, submission requirements, assessment criteria and questions you can use to check your understanding.
+State deliverables, constraints, submission requirements and assessment criteria. Include questions learners can use to check their own understanding.
 
 ## 14. Summary and further learning
-Key takeaways, connection to the next topic and authoritative references for deeper study.
+Summarize key ideas, connect the lesson to the next topic and provide reliable references for deeper study.
 
----
+## Publication review checklist
 
-## Separate content-maintainer notes
-The following are production notes, not part of the learner lesson:
-- Record misconceptions or questions that need clearer explanations.
-- Record examples that need testing or updating.
-- Verify links, commands, code and expected outputs before publication.
+Before publishing, verify that:
+- The intended learner, level and prerequisites are clear.
+- Objectives match the actual content and assessment.
+- The lesson addresses the learner directly.
+- Each important concept has its own explanation and examples.
+- Code, commands, outputs and references are accurate and reproducible.
+- Practical tasks include verification and safety guidance.
+- Exercises provide a meaningful range of challenge.
+- Links and external references have been checked.
+- Future topics are not presented as already completed.
