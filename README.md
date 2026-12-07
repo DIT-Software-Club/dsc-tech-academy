@@ -2,40 +2,57 @@
 
 **Learn. Practice. Build. Innovate.**
 
-Welcome to **DSC Tech Academy**, the public learning repository of DIT Software Club. This academy helps learners understand computing and develop practical technology skills—from first principles to advanced engineering and real-world projects.
+Welcome to **DSC Tech Academy**, the public learning repository of DIT Software Club. Use this repository to study computing, software development, engineering and emerging technologies—from fundamental concepts to advanced topics and practical projects.
 
-> **New here? Start with [START HERE](START-HERE.md).** It explains where to begin, how to study, how sessions work and how to get help.
+> **New to the academy? Start with [START HERE](START-HERE.md).** You will find a clear route through the materials and guidance on how to study independently.
 
-## What you will learn
-The curriculum covers computing foundations, programming and problem-solving, algorithms, Git and collaboration, databases, web/backend/mobile/desktop development, software engineering and architecture, UI/UX, testing, cybersecurity, Linux and networking, cloud and DevOps, AI/ML, data engineering, open source and technology entrepreneurship. It is not limited to web development.
+## What you can learn
 
-## Learning route
-1. **Understand the learning process:** [Start Here](START-HERE.md).
-2. **See the full journey:** [Overall roadmap](roadmap/overall-learning-roadmap.md).
-3. **Choose a direction when ready:** [Learning paths](roadmap/learning-paths.md).
-4. **Begin with the foundations:** [Module 01](modules/01-computing-software-development/README.md).
-5. **Practise and demonstrate understanding:** [Labs](practical-labs/README.md), [assignments](assignments/README.md), [assessments](assessments/README.md) and [projects](projects/README.md).
-6. **Look up unfamiliar terms:** [Learner glossary](GLOSSARY.md).
+Explore computing foundations, programming and problem-solving, algorithms, Git and collaboration, databases, web, backend, mobile and desktop development, software engineering and architecture, UI/UX, testing, cybersecurity, Linux and networking, cloud and DevOps, artificial intelligence and machine learning, data engineering, open source and technology entrepreneurship.
 
-## How learning works
-The normal weekly pattern is two online sessions and one in-person session. Online sessions usually introduce concepts and demonstrate techniques; the physical session emphasizes hands-on practice, teamwork and feedback. This is a delivery pattern, not a deadline: a topic may take as many sessions as needed. Progress is based on demonstrated learning outcomes, not the number of weeks attended.
+The academy covers more than web development. You can build broad foundations before exploring areas that match your interests.
 
-Learners have different starting points. Every topic should establish its prerequisites, explain new terms, build from fundamentals and offer foundational, intermediate and advanced activities. Asking questions and revisiting a concept are expected parts of learning.
+## Your learning route
 
-## What a complete learning session contains
-A strong session explains the topic in a logical sequence: purpose and objectives; prerequisites and terminology; concepts and how they work; examples and real-world applications; demonstrations; guided practical work; exercises at different levels; common mistakes and troubleshooting; best practices and relevant security/privacy considerations; assignment; assessment criteria; summary; and reliable further reading.
+1. **[Start here](START-HERE.md)** to understand how to use the repository.
+2. **[Explore the learning roadmap](roadmap/overall-learning-roadmap.md)** to see how topics connect.
+3. **[Explore learning paths](roadmap/learning-paths.md)** when you are ready to focus on an area.
+4. **[Begin Module 01](modules/01-computing-software-development/README.md)** and build your foundations.
+5. **Practise what you learn** through [practical labs](practical-labs/README.md), [assignments](assignments/README.md), [assessments](assessments/README.md) and [projects](projects/README.md).
+6. **[Look up unfamiliar terms](GLOSSARY.md)** whenever you need clarification.
 
-## Academy sections
+## How the learning sessions work
+
+The usual weekly pattern has two online sessions and one in-person session. The online sessions introduce concepts, explain them in depth and demonstrate techniques. The in-person session focuses on hands-on practice, teamwork, questions and feedback.
+
+This pattern is not a deadline. A topic may take more than one week or several sessions. Move forward when you can explain the ideas and apply the required skills—not simply because a certain amount of time has passed.
+
+## How each topic is explained
+
+You should be able to study each published lesson in a logical sequence. Depending on the subject, a lesson should include:
+
+- What the concept means and why it matters.
+- Prerequisites and clearly defined terminology.
+- How the concept works, step by step.
+- Diagrams, examples and real-world applications.
+- Code or command examples with explanations, instructions and expected results.
+- Guided practical activities and independent exercises.
+- Common mistakes, troubleshooting and relevant safety or security guidance.
+- Assignments, assessment criteria, a summary and further reading.
+
+For programming topics, important concepts such as syntax, semantics, variables, data types, operators and control structures should be explained separately and in depth. Examples should be followed by explanations of the code, expected output and ways to test your understanding.
+
+## Explore the repository
+
 - [Roadmap](roadmap/README.md) · [Modules](modules/README.md) · [Glossary](GLOSSARY.md)
 - [Practical labs](practical-labs/README.md) · [Assignments](assignments/README.md) · [Assessments](assessments/README.md)
-- [Projects](projects/README.md) · [Resources](resources/README.md)
+- [Projects](projects/README.md) · [Learning resources](resources/README.md)
 - [Contributing](CONTRIBUTING.md) · [Code of Conduct](CODE_OF_CONDUCT.md)
 
-## Important
-A roadmap topic is a planned learning area, not proof that it has already been fully taught. Each module should clearly state what is covered, what learners should be able to do, what remains outside its scope and how understanding is assessed. Do not claim a project, lab or skill is complete without evidence.
+## Understand what is available
+
+A topic appearing on the roadmap means it is part of the planned learning journey; it does not mean a complete lesson or practical activity has already been published. Each available module identifies its scope, learning outcomes, practical work and assessment approach. Check the module page to see what you can study now.
 
 ## License
-Academy materials are provided under the [MIT License](LICENSE), unless otherwise stated. Third-party resources remain subject to their own terms.
 
-## Teaching quality standard
-See [Learning and Teaching Standards](LEARNING-STANDARDS.md) for the required depth, structure, practical verification and assessment quality of academy materials.
+Academy materials are provided under the [MIT License](LICENSE), unless otherwise stated. Third-party resources remain subject to their own terms.
