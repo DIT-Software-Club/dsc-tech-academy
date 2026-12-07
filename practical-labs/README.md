@@ -10,8 +10,8 @@ Labs turn concepts into observable skills. Every lab should state its objective,
 - Record environment details and errors for reproducibility.
 - Ensure screenshots/logs do not expose sensitive information.
 
-## Current lab
-Complete the application system-analysis activity in [Session 01A](../modules/01-computing-software-development/session-01a-understanding-computing.md).
-
 ## Module 01 lab
-- [Module 01 — Analyse a Digital System](module-01-system-analysis-lab.md): analyse a familiar application, draw its system model, identify failure cases and design tests. The lab includes deliverables, safety notes and an extension challenge.
+- [Module 01 — Analyse a Digital System](module-01-system-analysis-lab.md): analyse a familiar application, draw its system model, identify failure cases and design tests.
+
+## Future labs
+Additional labs will be added alongside their relevant modules. A roadmap topic is not a published practical until its lab instructions and verification criteria are available.
