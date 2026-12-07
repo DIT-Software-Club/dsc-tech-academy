@@ -36,3 +36,6 @@ A roadmap topic is a planned learning area, not proof that it has already been f
 
 ## License
 Academy materials are provided under the [MIT License](LICENSE), unless otherwise stated. Third-party resources remain subject to their own terms.
+
+## Teaching quality standard
+See [Learning and Teaching Standards](LEARNING-STANDARDS.md) for the required depth, structure, practical verification and assessment quality of academy materials.
