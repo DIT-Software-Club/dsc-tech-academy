@@ -57,3 +57,6 @@ Use only accounts, devices, networks and systems you own or have explicit permis
 **[Open Module 01 — Introduction to Computing & Software Development](modules/01-computing-software-development/README.md).** It starts from the fundamentals and requires no prior programming experience.
 
 Useful links: [Roadmap](roadmap/overall-learning-roadmap.md) · [Learning paths](roadmap/learning-paths.md) · [Glossary](GLOSSARY.md) · [Resources](resources/README.md).
+
+## What quality to expect
+Every learning artifact should follow the [Learning and Teaching Standards](LEARNING-STANDARDS.md): clear explanations, defined terminology, examples, practical verification, troubleshooting and fair assessment.
