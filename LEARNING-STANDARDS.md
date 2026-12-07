@@ -1,6 +1,6 @@
-# Learning Content Standards
+# Content Publication Standards — Maintainer Reference
 
-This document defines the quality requirements for learning materials published in DSC Tech Academy. It is primarily a content-development and review standard; learner-facing lessons should remain written directly to the learner.
+This is an internal reference for people who prepare, review or maintain DSC Tech Academy learning materials. It is not a learner lesson and is not part of the learner study sequence. Published lessons must remain written directly to the learner.
 
 ## 1. Write directly to the learner
 The main repository is for learners. Write lesson explanations, instructions, practical activities and self-assessments in a clear learner-facing voice. Use direct wording such as “you will learn”, “follow these steps”, “try this exercise” and “check your understanding”.
