@@ -69,3 +69,34 @@ Write a short, reasoned comparison of two languages for one defined use case. As
 Software makes systems useful; programming expresses algorithms in formal languages; execution models and language choice depend on context. Next: [Session 01C — Software Engineering and SDLC](session-01c-software-engineering-and-sdlc.md).
 
 Further learning: [Python Docs](https://docs.python.org/3/), [Java Docs](https://docs.oracle.com/en/java/), [MDN JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide).
+
+## Deeper concepts: algorithms and control structures
+An algorithm is a finite, ordered method for solving a problem. One problem can have multiple valid algorithms with different clarity, resource use and performance. A program implements an algorithm and supporting behaviour in a programming language.
+
+Three fundamental control structures are **sequence** (instructions run in order), **selection** (a condition chooses a path) and **iteration** (instructions repeat). Programs also use variables to refer to values, data types to define kinds of values and operations, functions to group reusable behaviour and data structures to organize information. These ideas are developed in later programming modules.
+
+## Demonstration: a small Python program
+```python
+price = 2500
+quantity = 3
+total = price * quantity
+print(total)
+```
+
+Price and quantity refer to integer values. The assignment operator associates the value on the right with the name on the left. The multiplication operator calculates the product. The print function displays the result. Expected output: 7500. This example assumes valid positive integer values; it does not address currency formatting, discounts, taxes, rounding or invalid input. A real application must define those rules. Predict the output before running the example, then change the quantity and explain the result.
+
+## Syntax, semantics and errors
+**Syntax** is the set of rules for writing valid statements. A syntax error violates those rules. **Semantics** concerns what a valid statement means. A **logic error** allows a program to run but produces an incorrect result because the algorithm or assumptions are wrong. A **runtime error** occurs while the program is executing, such as an invalid operation or unavailable resource. Debugging means gathering evidence to identify the cause; random edits make diagnosis harder.
+
+## Choosing a language responsibly
+There is no universally best language. Consider the problem domain, target platform, performance, safety, ecosystem, libraries, deployment environment, maintainability, team capability and long-term support. JavaScript is common in browsers; Java is used in many backend and enterprise systems; Python is common in automation, education and data work; C and C++ are used where low-level control or performance is important. These examples are not exclusive boundaries.
+
+## Test design before implementation
+For a calculation of price multiplied by quantity, define expected behaviour before testing. A zero quantity may legitimately produce zero. A negative price may be invalid or may represent an adjustment depending on business rules. Tests are meaningful only when requirements define the expected result. Include normal, boundary and invalid cases rather than testing only the happy path.
+
+## Additional questions
+- How does an algorithm differ from a program?
+- Why does a successful compilation not prove the program is correct?
+- Give an example of a syntax error and a logic error.
+- Why can one language support more than one programming paradigm?
+- What information should be known before choosing a language?
