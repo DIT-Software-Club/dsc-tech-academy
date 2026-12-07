@@ -1,0 +1,13 @@
+# Assignments
+
+Assignments assess independent understanding and application. Each should specify objective, requirements, constraints, deliverables, submission method and assessment rubric. Add a deadline only when the instructor explicitly sets one.
+
+## Expectations
+- Submit original work and acknowledge sources, libraries and collaborators.
+- Explain decisions; do not submit unexplained output.
+- Include reproduction steps for practical results.
+- Do not include secrets or personal data in public submissions.
+- Ask for clarification when requirements are ambiguous.
+
+## Current assignment
+Complete the system analysis in [Session 01A](../modules/01-computing-software-development/session-01a-understanding-computing.md).
