@@ -11,3 +11,6 @@ Assignments assess independent understanding and application. Each should specif
 
 ## Current assignment
 Complete the system analysis in [Session 01A](../modules/01-computing-software-development/session-01a-understanding-computing.md).
+
+## Module 01 assignment
+- [Computing and Software Engineering Foundations](module-01-engineering-foundations-brief.md): explain foundational concepts, analyse a system, express an algorithm and apply the SDLC. Use the published rubric before submission.
