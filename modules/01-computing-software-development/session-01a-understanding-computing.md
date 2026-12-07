@@ -185,11 +185,11 @@ Information can be misleading when data is:
 
 The **IPOS model** is a simplified way to understand what a computer system does.
 
-<escape>
+```text
 [Input] → [Processing] → [Output]
                  ↕
               [Storage]
-</escape>
+```
 
 ### 8.1 Input
 
