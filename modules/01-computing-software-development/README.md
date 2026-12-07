@@ -52,3 +52,12 @@ Assessment should check understanding, practical application, reasoning and comm
 After completing the foundation, proceed to programming logic and problem solving. Refer to the [overall roadmap](../../roadmap/overall-learning-roadmap.md) for the wider sequence.
 
 [Session template](session-template.md) · [Glossary](../../GLOSSARY.md) · [Start Here](../../START-HERE.md)
+
+
+## 10. Teaching and practical materials
+- [Instructor guide](instructor-guide.md): facilitation sequence, teaching prompts, misconceptions and progression checks.
+- [System analysis lab](../../practical-labs/module-01-system-analysis-lab.md): guided practical with deliverables and verification.
+- [Engineering foundations assignment](../../assignments/module-01-engineering-foundations-brief.md): independent application of the module.
+- [Assessment rubric](../../assessments/module-01-assessment-rubric.md): observable performance criteria and oral verification prompts.
+- [Learner glossary](../../GLOSSARY.md): beginner-friendly definitions.
+- [Learning standards](../../LEARNING-STANDARDS.md): minimum quality requirements for explanations, examples and practical work.
