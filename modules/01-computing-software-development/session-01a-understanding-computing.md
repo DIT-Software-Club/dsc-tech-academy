@@ -52,3 +52,32 @@ Submit a one-page analysis and diagram. Mark observations and assumptions, input
 Computing studies computational systems; computers execute instructions to process data; hardware provides physical capability and software supplies instructions. Next: [Session 01B — Software and Programming](session-01b-software-and-programming.md).
 
 Further learning: [ACM Curricula](https://www.acm.org/education/curricula-recommendations), [GCFGlobal Computer Basics](https://edu.gcfglobal.org/en/computerbasics/), [Britannica — Computer](https://www.britannica.com/technology/computer).
+
+## Deeper concepts: bits, bytes and data representation
+A **bit** is the smallest basic unit of digital information and has a value of 0 or 1. A **byte** is commonly eight bits. Computers represent numbers, text, images, sound and video as encoded bit patterns. An encoding or file format defines how those patterns should be interpreted. The same pattern can mean different things under different formats, so context and agreed encoding rules matter. A file extension is a clue about a file's format, not proof that its contents are valid or safe.
+
+## CPU and memory hierarchy
+A simplified explanation of CPU work is the **fetch–decode–execute cycle**: the processor fetches an instruction, decodes the operation and executes it. Modern processors use pipelines, caches, multiple cores and other optimizations, so this is an introductory model rather than a complete account of modern processor design.
+
+The CPU has very fast small storage locations called **registers**. **Cache** keeps copies of frequently needed data close to the processor. **RAM** holds active instructions and data. **Persistent storage** retains files and applications when power is removed. This is a memory hierarchy: capacity, cost and speed differ at each level. Virtual memory can use storage to extend the address space available to programs, but it is not equivalent in speed to physical RAM.
+
+## Operating system, drivers and applications
+An **operating system (OS)** manages resources such as processor time, memory, files, devices and network access. It provides services that applications can request through system interfaces and libraries. A **device driver** helps the OS communicate with a hardware device. Applications normally do not need to control every hardware detail themselves. Exact designs vary between operating systems and device types.
+
+## Example: a networked student portal
+When a learner opens a portal, a browser may resolve a domain name, establish a network connection, send an HTTP request and receive a response. The browser renders the returned content. The wider service may involve a network interface, routers, servers, application code, identity services and databases. A network outage can stop the portal loading even if the learner's laptop is functioning normally. The visible interface does not reveal every internal component; mark internal explanations as hypotheses unless independently verified.
+
+## Guided practical procedure
+1. Identify the device and its input/output methods.
+2. Inspect the operating system's system-information screen; record general device capabilities without exposing serial numbers or personal identifiers.
+3. Open a familiar application and list visible inputs and outputs.
+4. Save a harmless test file and locate it using the file manager.
+5. If safe, compare an offline feature with an online feature; reconnect afterward.
+6. Record what you observed, what you inferred and what evidence would verify each inference.
+
+## Additional questions
+- Why does a bit pattern need an encoding or context?
+- Why is RAM not a substitute for persistent storage?
+- What services does the operating system provide to applications?
+- Why might an online portal fail while an offline calculator continues to work?
+- Which parts of your system diagram are observations and which are assumptions?
