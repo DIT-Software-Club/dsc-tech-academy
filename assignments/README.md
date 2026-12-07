@@ -9,8 +9,8 @@ Assignments assess independent understanding and application. Each should specif
 - Do not include secrets or personal data in public submissions.
 - Ask for clarification when requirements are ambiguous.
 
-## Current assignment
-Complete the system analysis in [Session 01A](../modules/01-computing-software-development/session-01a-understanding-computing.md).
-
 ## Module 01 assignment
 - [Computing and Software Engineering Foundations](module-01-engineering-foundations-brief.md): explain foundational concepts, analyse a system, express an algorithm and apply the SDLC. Use the published rubric before submission.
+
+## Future assignments
+Assignments for other modules will be published with their learning outcomes and marking criteria. Do not assume a roadmap topic already has an active assignment.
