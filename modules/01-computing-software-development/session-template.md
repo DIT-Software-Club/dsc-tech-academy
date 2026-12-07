@@ -1,46 +1,53 @@
-# Session Template
+# Learning Session Template
 
-## 1. Overview
-Module/session, topic, intended level, scope and why the topic matters.
+Use this structure to study a topic. Each published session should give you enough information to understand the concepts, follow examples and practise independently.
+
+## 1. Session overview
+What the topic covers, why it matters and where it fits in the module.
 
 ## 2. Learning objectives
-Use observable verbs: define, explain, compare, implement, test, diagnose and justify.
+What you should be able to explain, compare, implement, test, diagnose or justify by the end.
 
 ## 3. Prerequisites
-List required knowledge and tools; explain or link unfamiliar prerequisites.
+Knowledge and tools you need before starting. If a prerequisite is unfamiliar, review the linked explanation first.
 
 ## 4. Key terminology
-Define essential terms in plain language and provide technical meanings where useful.
+Definitions of essential terms, including abbreviations and technical meanings.
 
 ## 5. Core concepts
-For each concept explain what it is, why it exists, how it works, when it is useful, its limitations and its relationships to other concepts.
+For each concept: what it is, why it exists, how it works, when it is useful, its limitations and how it relates to other concepts.
 
 ## 6. How it works
-Describe mechanisms, workflows, data flow or architecture. Use labelled diagrams when helpful.
+Mechanisms, workflows, data flow or architecture, supported by labelled diagrams where useful.
 
 ## 7. Examples and applications
-Use realistic examples; distinguish verified facts from assumptions.
+Realistic examples that show how the concept is used. Assumptions should be clearly identified.
 
 ## 8. Demonstration
-Provide reproducible steps; explain commands, code, expected output and failure cases.
+Reproducible steps. Code and commands should include purpose, prerequisites, instructions, expected output and relevant failure cases.
 
-## 9. Guided practical lab
-State objective, prerequisites, environment, steps, expected result, verification and safety/cleanup notes.
+## 9. Guided practical work
+Objective, prerequisites, environment, ordered steps, expected result, verification and safety/cleanup notes.
 
 ## 10. Exercises
-Include foundational, intermediate and advanced challenges.
+Foundation, intermediate and advanced challenges so you can practise at an appropriate level.
 
 ## 11. Common mistakes and troubleshooting
-Describe symptoms, likely causes, diagnostic steps and safe fixes.
+Symptoms, likely causes, diagnostic steps and safe ways to resolve problems.
 
 ## 12. Best practices and security
-Address maintainability, accessibility, privacy, safety and security where relevant.
+Relevant guidance for maintainability, accessibility, privacy, safety and security.
 
-## 13. Assignment and assessment
-State deliverables, constraints, submission format and observable assessment criteria.
+## 13. Assignment and self-assessment
+Deliverables, constraints, submission requirements, assessment criteria and questions you can use to check your understanding.
 
 ## 14. Summary and further learning
-Connect key takeaways to the next topic and link authoritative, verified references.
+Key takeaways, connection to the next topic and authoritative references for deeper study.
 
-## Instructor notes
-Record misconceptions, questions to revisit and improvements for the next delivery.
+---
+
+## Separate content-maintainer notes
+The following are production notes, not part of the learner lesson:
+- Record misconceptions or questions that need clearer explanations.
+- Record examples that need testing or updating.
+- Verify links, commands, code and expected outputs before publication.
