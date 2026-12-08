@@ -212,6 +212,22 @@ You have completed the practical when:
 
 A GitHub account or repository URL alone is not sufficient evidence of competence. Completing this exercise does not grant administrative authority over any repository or organization.
 
-## 16. Summary
+## 16. Team debrief and knowledge check
+
+Each learner should answer individually after the team practical:
+
+1. Which change did you personally contribute, and which commit records it?
+2. How did your branch differ from the default branch before integration?
+3. What did the pull request allow the team to inspect that a commit alone did not?
+4. What feedback did you receive or provide, and how was it addressed?
+5. If a merge conflict occurred, what caused it and how did you preserve the intended changes?
+6. Which account, repository or organization setting affected your work, and who had authority to change it?
+7. What security or privacy risk did your team identify, and what control reduced it?
+8. Which GitHub platform feature did you select or reject, and why?
+9. What evidence is still missing or not verified?
+
+A learner should be able to explain their own work without relying on another team member to answer.
+
+## 17. Summary
 
 This practical demonstrates how version control supports teamwork and how GitHub's wider platform supports project delivery. It connects task definition, local development, commits, branches, remote synchronization, pull requests, review, conflict resolution, documentation, account security, repository governance, organization permissions and informed platform choices.
