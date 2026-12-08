@@ -2,11 +2,21 @@
 
 ## 1. Lesson overview
 
-This session combines the skills from Sessions 02A–02G. You will work in a small team on a training repository and demonstrate a realistic contribution workflow. The goal is to practise collaboration safely before contributing to a substantial shared project.
+This capstone combines the skills from Sessions 02A–02G and the account, repository, organization and platform knowledge from Sessions 02I–02L. You will work in a small team on a training repository, demonstrate a realistic contribution workflow and carry out a safe configuration review.
+
+The goal is to practise collaboration and make informed decisions before contributing to an important shared project. This is a controlled learning exercise: do not make unauthorized or irreversible changes to real accounts, organizations or repositories.
 
 ## 2. Learning objectives
 
-By completing the practical, you should be able to create or clone a repository, coordinate tasks, use branches and commits, push work, open and review pull requests, resolve a controlled conflict, document the project and apply basic repository security practices.
+By completing the practical, you should be able to:
+- create or clone a repository and coordinate team tasks;
+- use branches, commits, remote synchronization, pull requests and reviews;
+- resolve a controlled merge conflict;
+- document the project and verify its contribution workflow;
+- inspect personal account and repository settings safely;
+- explain organization roles and policies, including settings you cannot access;
+- select a suitable GitHub platform feature or integration and justify the choice;
+- identify security, permission, plan and privacy considerations.
 
 ## 3. Team and project scenario
 
@@ -86,7 +96,63 @@ With instructor or team agreement, two contributors should edit the same sentenc
 
 Follow the procedure in Session 02D. Do not use a valuable project file for this exercise.
 
-## 10. Final verification
+## 10. Account, repository and organization settings review
+
+This is a guided inspection and decision-making activity. Use your own account and the training repository. Do not change security-sensitive settings merely to complete the exercise.
+
+### 10.1 Personal account
+
+Review the relevant controls covered in Session 02I:
+- profile information and public visibility;
+- verified email and email privacy;
+- two-factor authentication, passkeys or security keys;
+- recovery methods and active sessions;
+- SSH keys and signing keys;
+- personal access tokens and authorized applications;
+- notification and accessibility preferences.
+
+Record the purpose and your understanding of the controls. Never include passwords, token values, recovery codes, private keys or sensitive account details in the report.
+
+### 10.2 Training repository
+
+Review the relevant controls covered in Session 02J:
+- repository visibility and access roles;
+- default branch and branch protection/rulesets;
+- pull request review and merge settings;
+- GitHub Actions permissions;
+- secrets, variables and environments;
+- webhooks and installed integrations;
+- available security analysis controls;
+- Pages, releases, archive, transfer and deletion options.
+
+For at least five settings, record the setting area, its purpose, who should be allowed to change it, one risk of poor configuration and how you would verify the effect. Do not test archive, transfer or deletion. Do not add real secrets or enable paid features.
+
+### 10.3 Organization
+
+If you have authorized read access to an organization, inspect the relevant areas from Session 02K:
+- owners, members and outside collaborators;
+- teams, team maintainers and repository access;
+- pending invitations and organization roles;
+- authentication and security policies;
+- member privileges, repository creation and Actions policies.
+
+If you do not have authorized access, mark the relevant items **not accessible** and explain what role would be needed. Do not request elevated access solely to complete this exercise and do not attempt to bypass restrictions.
+
+## 11. GitHub platform feature decision
+
+Use Session 02L to select one feature or integration that could reasonably support the training project. Examples include GitHub Projects, Discussions, Actions, Pages, Releases, Codespaces, Packages, GitHub CLI or an API integration.
+
+Write a short decision note:
+1. What problem would the selected feature solve?
+2. Who would use or maintain it?
+3. What permissions, data or external services would it require?
+4. Is it available under the current repository/account plan and policy?
+5. What costs, operational work or security risks might apply?
+6. Why is it more suitable than at least one alternative?
+
+You do not need to enable or deploy the feature. A reasoned selection is sufficient.
+
+## 12. Final verification
 
 Before the team merges and marks the work complete:
 - inspect all changed files;
@@ -96,9 +162,10 @@ Before the team merges and marks the work complete:
 - verify the contribution guide matches the actual workflow;
 - check that no secret or personal data was committed;
 - confirm PRs were reviewed;
-- record any limitations honestly.
+- review the settings audit for unsupported assumptions;
+- record any inaccessible controls and other limitations honestly.
 
-## 11. Required evidence
+## 13. Required evidence
 
 Submit:
 1. Repository URL.
@@ -108,12 +175,15 @@ Submit:
 5. A screenshot or text output of commit history.
 6. A short summary of one code/content review.
 7. A description of the conflict exercise and resolution.
-8. A security checklist showing what was inspected.
-9. A reflection on what went well, what was difficult and what the team would improve.
+8. A settings review table covering at least five settings.
+9. Organization review or a clear list of items not accessible.
+10. The GitHub platform feature decision note.
+11. A security checklist showing what was inspected.
+12. A reflection on what went well, what was difficult and what the team would improve.
 
 Do not publish private information in screenshots. If the repository is private, provide evidence through the approved submission channel.
 
-## 12. Individual reflection
+## 14. Individual reflection
 
 Answer independently:
 1. What is one difference between Git and GitHub?
@@ -122,9 +192,11 @@ Answer independently:
 4. What did a reviewer identify or help improve?
 5. How did you resolve a conflict?
 6. What would happen if a real API key were committed?
-7. Which part of the workflow still requires more practice?
+7. Which account or repository setting has the greatest security impact in your scenario, and why?
+8. What would you need to check before installing an integration?
+9. Which part of the workflow still requires more practice?
 
-## 13. Completion criteria
+## 15. Completion criteria
 
 You have completed the practical when:
 - each contributor has made a traceable contribution;
@@ -133,11 +205,13 @@ You have completed the practical when:
 - review feedback has been handled;
 - the conflict exercise has been resolved and checked;
 - the final repository documentation is usable;
-- security checks have been completed;
+- the account and repository settings review is evidence-based and safe;
+- organization access limitations are recorded honestly;
+- the platform feature decision considers permissions, availability, cost and security;
 - evidence and reflection are submitted.
 
-A GitHub account or repository URL alone is not sufficient evidence of competence.
+A GitHub account or repository URL alone is not sufficient evidence of competence. Completing this exercise does not grant administrative authority over any repository or organization.
 
-## 14. Summary
+## 16. Summary
 
-This practical demonstrates how version control supports teamwork. The complete workflow connects task definition, local development, commits, branches, remote synchronization, pull requests, review, conflict resolution, documentation and security.
+This practical demonstrates how version control supports teamwork and how GitHub's wider platform supports project delivery. It connects task definition, local development, commits, branches, remote synchronization, pull requests, review, conflict resolution, documentation, account security, repository governance, organization permissions and informed platform choices.
