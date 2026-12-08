@@ -238,3 +238,9 @@ Your GitHub account represents your individual identity and controls sign-in, pr
 - SSH authentication: https://docs.github.com/en/authentication/connecting-to-github-with-ssh
 - Personal access tokens: https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens
 - Notifications: https://docs.github.com/en/account-and-profile/managing-subscriptions-and-notifications-on-github
+
+---
+
+## Continue to the next session
+
+You have completed **02I — GitHub Account, Profile and Personal Settings**. Continue your learning in [02J — GitHub Repository Settings, Governance and Protection](session-02j-github-repository-settings-and-governance.md). Review the key concepts and complete the practical exercise in this session before moving on.
