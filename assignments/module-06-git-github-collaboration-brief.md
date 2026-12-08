@@ -62,7 +62,48 @@ Create a controlled conflict in a disposable file by changing the same line on t
 
 Explain why choosing one side without understanding the change can cause data loss.
 
-## 7. Task 6 — Repository security and responsible practice
+## 7. Task 6 — GitHub personal account settings and security
+
+Using your own account, inspect settings privately and answer:
+1. Explain username, display name, public profile, profile README and commit identity.
+2. Explain password, 2FA, passkeys/security keys and recovery codes.
+3. Distinguish SSH public/private keys, GPG signing keys and personal access tokens.
+4. Explain verified email addresses, commit email and noreply addresses.
+5. Explain active sessions and authorized applications.
+6. Describe how you would respond to an unfamiliar session or exposed token.
+7. Identify notification and privacy settings that matter to a contributor.
+
+Do not submit passwords, tokens, recovery codes, private keys or screenshots that expose sensitive account information. State whether a setting was inspected, not its secret value.
+
+## 8. Task 7 — Repository settings and governance
+
+Using a disposable repository or read-only review, explain:
+1. Public, private and internal visibility, and why visibility is not a license.
+2. Default branch, repository features, topics and template repositories.
+3. Repository roles and least privilege.
+4. Branch protection and rulesets.
+5. Pull request merge methods and review requirements.
+6. GitHub Actions permissions, `GITHUB_TOKEN`, secrets, variables and environments.
+7. Webhooks and integration permissions.
+8. Dependency graph, Dependabot, secret scanning, push protection and code scanning.
+9. Pages, releases, archive, transfer and deletion.
+
+For at least five settings, document purpose, who may change it, security impact and a suitable choice for the training repository.
+
+## 9. Task 8 — Organizations, teams and governance
+
+Explain:
+1. Personal accounts versus organizations versus enterprise accounts.
+2. Owners, members, outside collaborators and repository roles.
+3. Teams, team maintainers and team visibility.
+4. Invitation and acceptance workflow.
+5. What to check when an invitation is not visible.
+6. Organization-level authentication, repository creation and Actions policies.
+7. How least privilege, offboarding and backup ownership protect an organization.
+
+If you do not have organization owner access, use the lesson material and clearly identify settings you could not inspect. Do not attempt to bypass access restrictions.
+
+## 10. Task 9 — Repository security and responsible practice
 
 Write a short review covering:
 - secrets and environment configuration;
@@ -75,7 +116,7 @@ Write a short review covering:
 
 Do not create or expose real secrets for this assignment.
 
-## 8. Task 7 — Team collaboration reflection
+## 11. Task 10 — Team collaboration reflection
 
 For the team practical, describe:
 1. Each contributor's responsibility.
@@ -87,30 +128,30 @@ For the team practical, describe:
 
 If you completed the individual alternative, explain the alternative workflow and clearly identify which team activities you could not perform.
 
-## 9. Deliverables
+## 12. Deliverables
 
 Submit:
-- a written explanation for Tasks 1 and 6;
-- a workflow diagram;
-- repository URL;
-- commit history evidence;
+- written answers for Tasks 1, 6, 7, 8 and 9;
+- workflow diagram;
+- repository URL and commit history evidence;
 - branch and PR links;
 - fetch/pull/push explanation and evidence;
 - conflict-resolution evidence;
-- review notes;
-- reflection;
-- a declaration identifying any part not completed or not verified.
+- settings review table;
+- review notes and team reflection;
+- a declaration identifying any part not completed, inaccessible or not verified.
 
-## 10. Quality and integrity requirements
+## 13. Quality and integrity requirements
 
 - Work must be your own; acknowledge sources and collaborators.
 - Use a training repository and safe sample content.
-- Do not include passwords, API keys, private keys or personal records.
+- Do not include passwords, API keys, private keys, recovery codes or personal records.
 - Explain commands and decisions rather than copying output without context.
 - Distinguish actual results from expected results.
+- If a setting was inaccessible, state that; do not pretend to have inspected it.
 - If a command or test was not run, state that clearly.
 - Ensure repository links and submitted evidence are accessible to the intended reviewer.
 
-## 11. Self-assessment before submission
+## 14. Self-assessment before submission
 
-Can you explain why Git and GitHub are different? Can you make a commit without uploading it? Can you create a branch and push it? Can you explain what a pull request reviews? Can you resolve a simple conflict while preserving intended changes? Can you identify what to do after a credential leak? If any answer is uncertain, revisit the relevant session and repeat the practical exercise.
+Can you explain why Git and GitHub are different? Can you make a commit without uploading it? Can you create a branch and push it? Can you explain what a pull request reviews? Can you explain the difference between account, repository and organization settings? Can you identify the effect of a branch protection rule? Can you resolve a simple conflict while preserving intended changes? Can you identify what to do after a credential leak? If any answer is uncertain, revisit the relevant session and repeat the practical exercise.
