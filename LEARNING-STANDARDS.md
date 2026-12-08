@@ -27,6 +27,23 @@ Move from familiar examples to formal concepts, then demonstrations and independ
 ## 5. Code and command examples
 Every code example should state its language, purpose, prerequisites, how to run it, expected output and important limitations. Explain unfamiliar syntax. Include at least one normal case and relevant edge or failure cases. Never include real credentials, private keys or personal data. Commands that modify or delete data must be clearly identified and explained before use.
 
+## 5.1 Guided practical examples and demonstrations
+
+Every module should include at least one guided example that directly demonstrates its learning outcomes and helps learners understand the expected quality and approach before attempting an independent lab or assignment. Examples must be part of the learner-facing module path, not restricted to facilitator-only materials.
+
+Each example should:
+- identify the module and the specific sessions or learning outcomes it demonstrates;
+- introduce a realistic scenario, objective and scope;
+- explain required tools, prerequisites and how to run or inspect the example;
+- provide complete source files or reproducible steps where appropriate;
+- explain important implementation decisions and connect them to concepts taught in the module;
+- describe expected results and include verification or testing steps;
+- include guided experiments, reflection questions and common troubleshooting;
+- state limitations, assumptions, security implications and whether the implementation is a prototype, simulation or production-ready system;
+- help learners understand the approach without giving them a ready-made answer to copy for an assignment.
+
+Choose technologies according to the module's subject and learner prerequisites. Examples may be runnable applications, command-line workflows, configuration exercises, SQL scripts, diagrams or other reproducible demonstrations. Do not force a programming-language project into a module where it does not improve learning. Test code and instructions before publication, and never claim that an example works unless it has been verified.
+
 ## 6. Practical labs
 Each lab must contain:
 1. Objective and expected learning outcome.
