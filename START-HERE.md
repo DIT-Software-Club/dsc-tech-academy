@@ -72,7 +72,11 @@ Remove passwords, tokens, private keys, personal records and other confidential 
 
 Use only accounts, devices, networks and systems that you own or have explicit permission to test. Do not publish credentials, private keys, personal records or confidential institutional information. Follow the [Code of Conduct](CODE_OF_CONDUCT.md) and acknowledge material you use.
 
-## 8. Begin learning
+## 8. Prepare for collaborative projects
+
+Before contributing to a shared team repository, study [Module 06 — Version Control & Collaborative Development with Git and GitHub](modules/06-git-github-collaboration/README.md). It starts with the fundamentals and covers local Git, GitHub repositories, branches, pull requests, reviews, merge conflicts, documentation and repository security. Complete its practical lab and demonstrate the workflow in a training repository before working in an important shared project.
+
+## 9. Begin learning
 
 **[Open Module 01 — Introduction to Computing & Software Development](modules/01-computing-software-development/README.md).**
 
@@ -80,6 +84,6 @@ It starts with fundamental concepts and does not require previous programming ex
 
 Useful links: [Roadmap](roadmap/overall-learning-roadmap.md) · [Learning paths](roadmap/learning-paths.md) · [Glossary](GLOSSARY.md) · [Learning resources](resources/README.md)
 
-## 9. Check your progress
+## 10. Check your progress
 
 After studying a lesson, try to explain its main concepts without copying the text, reproduce its examples, complete the exercises and identify anything you still find difficult. Use the objectives and assessment criteria to decide what to review next. Understanding and practical ability matter more than how quickly you finish.
