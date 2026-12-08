@@ -54,13 +54,21 @@ For each session:
 
 Do not move forward simply because you have read a page. Check that you can explain the concepts and use them in a new example.
 
-## 6. Module practical task
+## 6. Practical examples and demonstrations
+
+Before attempting the practical lab or assignment, study and run the [Student Registration System example](examples/student-registration-demo/README.md).
+
+This example connects Sessions 01A–01C to a small working application. It demonstrates input, processing, output and browser-local storage; introduces HTML, CSS and JavaScript; and gives you a concrete scenario for identifying requirements, implementation choices, tests and limitations.
+
+Read its guide, run the application, inspect the source files and complete the experiment questions. The example is a learning reference, not an assignment solution. It is front-end only and does not provide a backend, shared database, authentication or production security.
+
+## 7. Module practical task
 
 Analyse one familiar digital application—for example, a calculator, messaging app, mobile-money app or student portal. Describe its purpose and users, inputs, processing, outputs, possible stored data, devices and software involved, and at least two failure cases. Separate what you directly observe from what you infer. Do not claim to know internal implementation details without evidence.
 
 Use the [Module 01 System Analysis Lab](../../practical-labs/module-01-system-analysis-lab.md) for step-by-step instructions.
 
-## 7. Evidence of your learning
+## 8. Evidence of your learning
 
 Keep evidence as you work through the module:
 
@@ -70,15 +78,15 @@ Keep evidence as you work through the module:
 - A short software development life cycle (SDLC) brief for a simple application, including relevant team roles and how they collaborate.
 - Completed exercises and a practical system analysis.
 
-## 8. Check your understanding
+## 9. Check your understanding
 
 Check whether you can explain concepts without simply repeating definitions, apply them to a new example and identify the limits of simplified models. Use the [Module 01 assessment rubric](../../assessments/module-01-assessment-rubric.md) to review the quality of your work.
 
-## 9. What to study next
+## 10. What to study next
 
 After completing Module 01, continue to [Module 02 — Version Control and Collaborative Development with Git and GitHub](../02-git-github-collaboration/README.md). Learn how to manage changes and collaborate safely before contributing to shared projects. The [overall learning roadmap](../../roadmap/overall-learning-roadmap.md) shows how programming logic and later topics fit into the wider learning journey.
 
-## 10. Other learning materials
+## 11. Other learning materials
 
 - [System analysis lab](../../practical-labs/module-01-system-analysis-lab.md): apply the module concepts to a familiar digital system.
 - [Engineering foundations assignment](../../assignments/module-01-engineering-foundations-brief.md): demonstrate your understanding through independent work.
