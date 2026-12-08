@@ -14,12 +14,9 @@ Each assignment should explain its objective, tasks, requirements, constraints, 
 - Do not include passwords, API keys, personal records or other secrets in public submissions.
 - Ask for clarification when a requirement is unclear.
 
-## Available assignment
+## Published assignments
 
 - [Module 01 — Computing and Software Engineering Foundations](module-01-engineering-foundations-brief.md): explain foundational concepts, analyse a system, express an algorithm and apply the software development life cycle (SDLC).
+- [Module 06 — Version Control and Collaborative Development](module-06-git-github-collaboration-brief.md): demonstrate local Git, remote synchronization, branching, pull requests, review, conflict resolution and security practices.
 
-## More assignments
-
-Assignments for other modules will appear here as the related learning materials become available. A topic on the roadmap does not automatically mean an assignment has been published.
-
-Check the assignment brief and course announcements for the submission method and deadline.
+Check each assignment brief and course announcements for the submission method and deadline.
