@@ -12,18 +12,22 @@ In your own words, explain computing, computer, data, information, hardware, sof
 Complete the [Module 01 System Analysis Lab](../practical-labs/module-01-system-analysis-lab.md). You may use the same system throughout this assignment.
 
 ### Task 3 — Explain programming
-Choose a simple problem, define its inputs, outputs and constraints, write pseudocode and create at least four test cases. You may implement it in a language you already know, but coding is optional for this foundation assignment. If you include code, state the language, explain how to run it and show the expected output.
+Choose a simple problem, define its inputs, outputs and constraints, write pseudocode and create at least four test cases. Then implement the solution in Python 3, run it, modify at least one part and test the modified version. Include the code, the test inputs, expected outputs and actual outputs. If you cannot access a Python environment, submit the complete code and manually trace at least four test cases; clearly label the program as not executed and do not claim that it ran.
 
 ### Task 4 — Apply the SDLC
-For a small application idea, identify its stakeholders, scope, at least three functional requirements, at least two quality or security requirements, one proposed design artefact, a testing approach, a deployment concern and a maintenance need.
+For a small application idea, identify its stakeholders and their needs, scope, at least three functional requirements, at least two quality or security requirements, one proposed design artefact, a testing approach, a deployment concern and a maintenance need. Also identify at least four relevant software team roles, describe each role's responsibility and explain how those roles would coordinate and share responsibility for quality.
 
-### Task 5 — Reflect
+### Task 5 — Team roles and collaboration
+
+For the application in Task 4, create a small responsibility map for at least four roles. Explain what information or work each role needs from another role, how decisions or changes should be communicated, and how the team can avoid treating quality or security as the responsibility of only one person.
+
+### Task 6 — Reflect
 Write 150–250 words explaining which concept challenged you most, how you resolved the confusion and what you would like to learn next.
 
 ## How to organize your submission
 Submit one clearly organized PDF or Markdown report containing:
 1. Title and learner identification, using only the method communicated for this course. Do not publish private contact details.
-2. Your responses to Tasks 1–5.
+2. Your responses to Tasks 1–6.
 3. Diagrams, tables and code where applicable.
 4. References and acknowledgements.
 5. An evidence appendix, if needed.
