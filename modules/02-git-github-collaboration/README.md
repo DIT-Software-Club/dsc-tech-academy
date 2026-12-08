@@ -31,11 +31,11 @@ By the end, you should be able to:
 14. Identify GitHub platform services including Gists, Discussions, Projects, Wiki, Pages, Releases, Packages, Actions, Codespaces and Marketplace.
 15. Distinguish GitHub Apps, OAuth Apps, webhooks, REST/GraphQL APIs and GitHub CLI.
 16. Apply least privilege, secret protection, licensing and contribution practices.
-17. Complete a small team workflow and provide evidence of your contribution.
+17. Complete an integrated team workflow, review relevant settings and provide verifiable evidence of your contribution.
 
 ## 3. Learning sequence
 
-Study sessions in order. A session may take more than one meeting.
+Study sessions in the order below. A session may take more than one meeting.
 
 | Session | Topic | Main outcome |
 |---|---|---|
@@ -46,13 +46,13 @@ Study sessions in order. A session may take more than one meeting.
 | 02E | Team Collaboration and Pull Requests | Contribute through a reviewed workflow |
 | 02F | Issues, Projects, Markdown and Documentation | Organize and communicate work |
 | 02G | Repository Security and Professional Practices | Protect code, access and project integrity |
-| 02H | Integrated Collaborative Practical | Demonstrate the contributor workflow |
 | 02I | GitHub Account, Profile and Personal Settings | Secure and manage an individual GitHub account |
 | 02J | GitHub Repository Settings, Governance and Protection | Configure a repository safely and understand administrative controls |
 | 02K | GitHub Organizations, Teams and Administrative Settings | Manage shared ownership, membership, roles and organization governance |
 | 02L | The GitHub Platform: Development Tools, Services and Integrations | Understand the wider platform, developer tools and integration choices |
+| 02H | Integrated Collaborative Practical | Demonstrate the complete contributor workflow and apply the settings/platform knowledge |
 
-Recommended order: complete 02A–02G first, study 02I–02K before administering real repositories or organizations, and use 02L to understand the wider GitHub ecosystem, then complete 02H as an integrated practical. Settings sessions include observation and controlled practice; learners must not change settings on a real club repository without authorization.
+Recommended order: complete 02A–02G first, then study 02I–02K before administering real repositories or organizations. Study 02L to understand the wider GitHub ecosystem. Finish with 02H as the integrated practical. Settings sessions include observation and controlled practice; learners must not change settings on a real club repository without authorization.
 
 ## 4. Tools and environment
 
