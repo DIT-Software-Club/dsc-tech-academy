@@ -52,7 +52,7 @@ Study sessions in the order below. A session may take more than one meeting.
 | 02L | [The GitHub Platform: Development Tools, Services and Integrations](session-02l-github-platform-features-and-integrations.md) | Understand the wider platform, developer tools and integration choices |
 | 02H | [Integrated Collaborative Practical](session-02h-integrated-collaborative-practical.md) | Demonstrate the complete contributor workflow and apply the settings/platform knowledge |
 
-Recommended order: complete 02A–02G first, then study 02I–02K before administering real repositories or organizations. Study 02L to understand the wider GitHub ecosystem. Finish with 02H as the integrated practical. Settings sessions include observation and controlled practice; learners must not change settings on a real club repository without authorization.
+Follow the session links in order: 02A → 02B → 02C → 02D → 02E → 02F → 02G → 02I → 02J → 02K → 02L → 02H. Each session ends with a direct link to the next one. Session 02H is the final integrated practical and brings together the knowledge and skills from the preceding sessions. Settings sessions include observation and controlled practice; learners must not change settings on a real club repository without authorization.
 
 ## 4. Tools and environment
 
