@@ -195,3 +195,9 @@ Branches isolate work; merges integrate it. A conflict means Git needs a human d
 - Git merge: https://git-scm.com/docs/git-merge
 - Resolving merge conflicts: https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging
 - Git switch: https://git-scm.com/docs/git-switch
+
+---
+
+## Continue to the next session
+
+You have completed **02D — Branching, Merging and Conflict Resolution**. Continue your learning in [02E — Team Collaboration and Pull Requests](session-02e-team-collaboration-pull-requests.md). Review the key concepts and complete the practical exercise in this session before moving on.
