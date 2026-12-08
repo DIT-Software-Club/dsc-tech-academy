@@ -70,18 +70,34 @@ git push -u origin docs/add-event-details
 Open a pull request on GitHub from **docs/add-event-details** into **main**. Describe the change, its purpose and how it was checked. Ask a teammate to review it. Address feedback with another commit, then merge according to the team's agreed policy.
 
 ### 4. Practise a controlled merge conflict
-Only do this in your disposable training repository with a teammate:
+Only do this in your disposable training repository with a teammate. Each contributor should work in a separate clone of the same remote repository.
 
-1. Both contributors start from the same latest **main**.
-2. Contributor A creates a branch and changes the first event title in **events.md**.
-3. Contributor B creates a different branch from that same earlier **main** and changes that same title differently.
-4. Commit and push both branches.
-5. Merge one branch first. Then update the other branch with the latest **main** and observe the conflict.
-6. Open the conflicted file. Identify the conflict markers, discuss the intended final wording and remove the markers while preserving the agreed content.
-7. Run **git status**, stage the resolved file and complete the merge.
-8. Verify the final file and history.
+1. Both contributors start from the same latest `main`.
+2. Contributor A creates branch `events/update-title-a`, changes the first event title in `events.md`, commits and pushes the branch.
+3. Contributor B creates branch `events/update-title-b` from that same earlier `main`, changes the same title to different wording, commits and pushes the branch.
+4. Merge Contributor A's branch into `main` first, using a pull request or the agreed training workflow.
+5. Contributor B switches to their branch and fetches the updated remote history:
 
-Do not resolve a conflict by blindly choosing one side. Understand both changes first.
+   ```bash
+   git switch events/update-title-b
+   git fetch origin
+   git merge origin/main
+   ```
+
+6. Git should report a conflict in `events.md` because both branches changed the same line differently. Open the file and inspect the conflict markers.
+7. Discuss the intended final wording, edit the file, and remove all conflict markers. Preserve the agreed content rather than blindly choosing one side.
+8. Verify the file, then complete the merge:
+
+   ```bash
+   git status
+   git add events.md
+   git merge --continue
+   git push
+   ```
+
+9. Update or reopen the pull request if needed, then verify the final file and history on GitHub.
+
+If Git reports that there is no merge in progress, stop and inspect `git status`; do not run `git merge --continue` blindly. The exact conflict behaviour depends on both branches containing different edits to the same lines.
 
 ### 5. Explore GitHub settings safely
 Use a disposable repository, not the DIT Software Club organization or a real production project, to inspect:
