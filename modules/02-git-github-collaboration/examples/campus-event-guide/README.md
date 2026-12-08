@@ -24,7 +24,7 @@ This small project is a practice repository for Module 02. Its purpose is to giv
 - **.gitignore** — examples of files that should not be committed.
 
 ## View the page
-Open **index.html**** in a browser. No build tools or server are required. Edit **events.md** to practise documentation; the static HTML page is a separate starter page and does not automatically read the Markdown file.
+Open **index.html** in a browser. No build tools or server are required. Edit **events.md** to practise documentation; the static HTML page is a separate starter page and does not automatically read the Markdown file.
 
 ## Practise the Git workflow
 
