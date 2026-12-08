@@ -296,7 +296,23 @@ For every selected feature, explain:
 
 Avoid enabling every feature just because it exists. Good engineering uses the smallest set of tools that satisfies the real requirement.
 
-## 20. Official documentation
+## 20. Knowledge check
+
+1. When is an Issue more appropriate than a Discussion?
+2. Why is a secret Gist not equivalent to a private repository?
+3. What is the difference between a Git tag and a GitHub Release?
+4. What are a workflow, job, step and runner in GitHub Actions?
+5. Why should a workflow's token permissions be limited?
+6. How do GitHub Apps differ from OAuth Apps and webhooks?
+7. What should you review before installing a Marketplace integration?
+8. Why is GitHub Pages not a general-purpose backend hosting service?
+9. When might the GitHub CLI be useful alongside Git?
+
+## 21. Summary
+
+GitHub provides planning, documentation, publishing, automation, development environments, package hosting and integration capabilities around Git repositories. Select services based on a real project need, then assess access permissions, data exposure, cost, maintenance and operational risk. A successful workflow or installed integration does not by itself prove that the application is correct or secure.
+
+## 22. Official documentation
 
 - GitHub Docs: https://docs.github.com/
 - GitHub Skills: https://skills.github.com/
