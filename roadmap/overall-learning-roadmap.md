@@ -8,7 +8,7 @@
 ## Stage 2 — Core engineering skills
 4. Programming fundamentals: types, variables, expressions, control flow, functions, modules, errors and I/O.
 5. Data structures and algorithms: complexity, arrays, maps, sets, stacks, queues, trees, graphs, searching and sorting.
-6. Git, GitHub, command line, collaboration, code review and documentation.
+6. **Git, GitHub, command line, collaboration, code review and documentation** — study [Module 06](../modules/06-git-github-collaboration/README.md) before contributing to a shared team project.
 7. Databases: relational modelling, SQL, transactions, indexes, constraints and non-relational concepts.
 8. Software testing and quality: test design, unit/integration/system testing, automation and debugging.
 
