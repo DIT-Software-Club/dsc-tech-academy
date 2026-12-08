@@ -200,3 +200,10 @@ Draw a simple workflow for two contributors working on the same application. Lab
 ## 14. Summary
 
 Version control manages change and preserves history. Git is a distributed version control system; GitHub hosts Git repositories and adds collaboration features. Understand the repository, working tree, staging area, commit, branch and remote before relying on commands.
+
+## 15. Official documentation
+
+- Pro Git — About Version Control: https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
+- Pro Git — What is Git?: https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F
+- Git reference: https://git-scm.com/docs
+- GitHub repositories overview: https://docs.github.com/en/repositories
