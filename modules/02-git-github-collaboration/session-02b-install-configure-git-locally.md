@@ -274,3 +274,11 @@ Evidence: terminal output showing Git version, configured identity (redact perso
 ## 18. Summary
 
 You installed and configured Git, created a local repository, staged selected changes, committed them and inspected history. These local concepts are the foundation for connecting to GitHub in the next session.
+
+## 19. Official documentation
+
+- Git downloads: https://git-scm.com/downloads
+- Git reference: https://git-scm.com/docs
+- Pro Git book — Getting Started: https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
+- Git configuration: https://git-scm.com/docs/git-config
+- Git ignore: https://git-scm.com/docs/gitignore
