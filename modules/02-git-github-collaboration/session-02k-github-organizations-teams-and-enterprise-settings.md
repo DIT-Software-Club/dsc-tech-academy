@@ -193,7 +193,11 @@ Do not create or modify a real organization policy without authorization. If you
 5. Why can enforcing 2FA or SAML without preparation disrupt membership?
 6. How does least privilege improve organization security?
 
-## 13. Official documentation
+## 13. Summary
+
+An organization provides shared ownership, membership, teams, repositories and governance controls. Organization roles, repository roles and team-maintainer responsibilities are distinct. Use individual accounts, small owner groups, team-based access and least privilege. Enterprise-wide controls are separate from organization settings and require the appropriate enterprise role and plan.
+
+## 14. Official documentation
 
 - Organizations: https://docs.github.com/en/organizations
 - Organization roles: https://docs.github.com/en/organizations/managing-peoples-access-to-your-organization-with-roles
