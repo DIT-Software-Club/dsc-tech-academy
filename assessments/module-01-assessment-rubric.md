@@ -17,16 +17,16 @@ The performance descriptions are not grades by themselves. Any marks, weighting 
 |---|---|---|---|---|
 | Conceptual understanding | Definitions are missing or substantially inaccurate. | Explains some terms but confuses important distinctions. | Accurately explains core terms and distinctions in your own words. | Explains accurately, connects concepts and identifies limits of simplified models. |
 | System analysis | Purpose, users or data flow are unclear. | Identifies basic elements but omits relationships or assumptions. | Models users, inputs, processing, outputs, storage and relevant dependencies. | Produces a clear model, distinguishes evidence from inference and explains system boundaries. |
-| Problem-solving and programming | Problem, inputs or outputs are not defined. | Provides partial steps or pseudocode with gaps. | Defines a logical sequence and appropriate test cases. | Handles constraints and edge cases, justifies the approach and evaluates alternatives. |
-| SDLC and requirements | Cannot explain the lifecycle or requirement types. | Identifies stages but requirements are vague or untestable. | Describes the lifecycle and writes clear, testable requirements. | Connects requirements, design, verification, validation, risk and maintenance coherently. |
-| Testing and quality | Little or no meaningful test evidence. | Tests only the normal path or expected results are unclear. | Includes normal, invalid/boundary and relevant failure tests. | Uses systematic tests, records evidence honestly and discusses quality/security trade-offs. |
+| Problem-solving and programming | Problem, inputs or outputs are not defined; no meaningful algorithm or evidence is provided. | Provides partial steps or pseudocode with gaps; testing evidence is incomplete. | Defines a logical algorithm, implements or clearly traces a solution, and provides appropriate test cases with honest expected/actual results. | Handles constraints and edge cases, tests a modified solution systematically, explains failures and justifies the approach. |
+| SDLC and requirements | Cannot explain the lifecycle or requirement types. | Identifies stages but requirements are vague or untestable. | Describes the lifecycle, writes clear testable requirements and identifies relevant team responsibilities. | Connects requirements, design, verification, validation, risk, team coordination and maintenance coherently. |
+| Testing and quality | Little or no meaningful test evidence. | Tests only the normal path or expected results are unclear. | Includes normal, invalid/boundary and relevant failure tests, recording actual results honestly. | Uses systematic tests, records reproducible evidence and discusses quality/security trade-offs. |
 | Communication and responsibility | Work is difficult to follow or unsafe/unattributed. | Some structure; sources or safety considerations are incomplete. | Clear structure, appropriate attribution and responsible handling of data. | Reproducible, concise and professional; limitations, privacy and security are explicit. |
 
 ## Evidence to prepare
 - Written explanations in your own words.
 - A system diagram and a distinction between observation and inference.
-- Pseudocode or an algorithm description with test cases.
-- Requirements and an SDLC brief.
+- Pseudocode or an algorithm description with test cases, plus Python implementation/run evidence or a clearly labelled manual trace when execution is unavailable.
+- Requirements and an SDLC brief, including a team-role and collaboration map.
 - Practical test evidence, or a clear explanation of why a test was not performed.
 - References and reflection.
 
