@@ -13,6 +13,19 @@ This guide supports facilitators teaching learners with mixed prior experience. 
 - Explain the distinction between observed behaviour and inferred internal implementation.
 - Share the assignment and rubric before learners begin assessed work.
 
+## Demonstration preparation — Student Registration System
+
+Use the [Student Registration System example](../modules/01-computing-software-development/examples/student-registration-demo/README.md) as the shared running example across all three sessions.
+
+Before delivery:
+1. Download or clone the repository and open the example's `index.html` in a modern browser.
+2. Test one successful registration, a duplicate registration number, a page refresh and clearing saved records.
+3. Confirm that the browser can use local storage. If it cannot, teach from the source and explain the limitation rather than claiming persistence works.
+4. Keep all demonstration records fictional. Never enter real student information.
+5. Have the HTML, CSS and JavaScript files ready in a text editor so learners can inspect the structure, presentation and behaviour separately.
+
+Use the example as a teaching aid, not as a complete institutional registration product. Explicitly point out the absence of a backend, authentication, server-side validation, shared database, authorization, backups and audit history.
+
 ## Session 01A — Understanding Computing
 
 **Teaching goal:** learners understand that computing is broader than operating a laptop and can model a simple system.
@@ -66,6 +79,14 @@ Suggested sequence:
 **Check for understanding:** ask learners to distinguish verification from validation and to explain why maintenance continues after release.
 
 **Common misconception:** Agile does not mean no planning or documentation; DevOps is not merely a tool; testing does not prove the absence of all defects.
+
+## Connect the three sessions through one example
+
+- **01A — Computing model:** ask learners to identify the form as input, JavaScript validation and record creation as processing, the confirmation/table as output, and browser local storage as local persistence. Explain that local storage is not the same as a shared institutional database.
+- **01B — Programming:** trace the form submission event through input reading, trimming, required-field checks, duplicate detection, object creation, storage and rendering. Ask learners to predict the result before each test. Show how `textContent` displays user input as text rather than interpreting it as HTML.
+- **01C — Software engineering:** derive functional requirements from the scenario, identify quality requirements and limitations, then connect each requirement to a verification case. Ask what additional components and controls a real university deployment would require.
+
+Do not teach the code as a black box. Explain the purpose of each file and trace one complete user action from the interface into JavaScript and back to the rendered table.
 
 ## Supporting mixed experience
 
