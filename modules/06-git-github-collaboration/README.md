@@ -10,7 +10,7 @@ Software is rarely built in one sitting or by one person. Developers change file
 
 This module teaches version control with Git and collaborative development using GitHub. Git is the version control system that records changes. GitHub is a hosting and collaboration platform built around Git repositories. They work together, but they are not the same thing.
 
-You will first learn the concepts and local Git workflow, then connect a local repository to GitHub, collaborate through branches and pull requests, handle conflicts, review changes and protect a repository.
+You will learn local Git, GitHub repositories, collaboration, account settings, repository settings, organization governance and security. The aim is not to memorize interface buttons: understand what each setting controls, who is allowed to change it, its security impact and how to verify the result.
 
 ## 2. Learning outcomes
 
@@ -25,23 +25,31 @@ By the end, you should be able to:
 8. Open, describe, review and update pull requests.
 9. Diagnose and resolve ordinary merge conflicts without discarding another contributor's work.
 10. Use issues, discussions, project boards, Markdown and repository documentation appropriately.
-11. Apply access control, secret protection, licensing and contribution practices.
-12. Complete a small team workflow and provide evidence of your contribution.
+11. Explain personal account settings, profile, sign-in security, notifications, SSH keys, tokens and authorized applications.
+12. Explain repository settings, access roles, branch protection, rulesets, Actions, secrets, environments, integrations and security analysis.
+13. Explain organization membership, teams, roles, invitations, administrative policies and governance.
+14. Apply least privilege, secret protection, licensing and contribution practices.
+15. Complete a small team workflow and provide evidence of your contribution.
 
 ## 3. Learning sequence
 
-Study the sessions in order. A session may take more than one meeting.
+Study sessions in order. A session may take more than one meeting.
 
 | Session | Topic | Main outcome |
 |---|---|---|
 | 06A | Version Control, Git and GitHub Fundamentals | Understand the problem, terminology and architecture |
 | 06B | Install, Configure and Use Git Locally | Create commits and inspect local history |
-| 06C | GitHub Repositories and Remote Synchronization | Connect local and remote repositories safely |
+| 06C | GitHub Repositories and Remote Synchronization | Create/clone repositories and synchronize work |
 | 06D | Branching, Merging and Conflict Resolution | Isolate and integrate work |
 | 06E | Team Collaboration and Pull Requests | Contribute through a reviewed workflow |
 | 06F | Issues, Projects, Markdown and Documentation | Organize and communicate work |
 | 06G | Repository Security and Professional Practices | Protect code, access and project integrity |
-| 06H | Integrated Collaborative Practical | Demonstrate the complete workflow |
+| 06H | Integrated Collaborative Practical | Demonstrate the contributor workflow |
+| 06I | GitHub Account, Profile and Personal Settings | Secure and manage an individual GitHub account |
+| 06J | GitHub Repository Settings, Governance and Protection | Configure a repository safely and understand administrative controls |
+| 06K | GitHub Organizations, Teams and Administrative Settings | Manage shared ownership, membership, roles and organization governance |
+
+Recommended order: complete 06A–06G first, study 06I–06K before administering real repositories or organizations, then complete 06H as an integrated practical. Settings sessions include observation and controlled practice; learners must not change settings on a real club repository without authorization.
 
 ## 4. Tools and environment
 
@@ -66,17 +74,20 @@ Official references:
 
 For each session, read the explanation before running commands. Use a disposable practice folder or training repository. Type commands yourself, inspect their output and deliberately make small mistakes in a safe environment to learn diagnosis. Never experiment with destructive commands in a valuable project.
 
-When a command is shown, understand:
-- what it does;
-- where it operates;
-- whether it changes files, Git history or a remote repository;
+When a command or setting is shown, understand:
+- what it does and why it exists;
+- where it applies: account, repository, organization or enterprise;
+- who is authorized to change it;
+- what data, people or workflows it affects;
 - what output or state change to expect;
 - how to verify the result;
-- how to recover safely if the result differs.
+- what risks and recovery options exist.
+
+GitHub's interface, plan entitlements and feature names can change. If a control is unavailable or has moved, consult the linked current GitHub Docs. Do not assume every feature is available on every plan.
 
 ## 6. Module practical work
 
-Complete the [Git and GitHub Collaboration Lab](../../practical-labs/module-06-git-github-collaboration-lab.md). You will create a training repository, make commits, use branches, connect to GitHub, open a pull request, review a teammate's contribution and resolve a controlled conflict.
+Complete the [Git and GitHub Collaboration Lab](../../practical-labs/module-06-git-github-collaboration-lab.md). You will create a training repository, make commits, use branches, connect to GitHub, open a pull request, review a teammate's contribution and resolve a controlled conflict. The extended lab also includes a settings and permissions review using a disposable repository.
 
 ## 7. Assignment and assessment
 
@@ -96,6 +107,10 @@ You are ready to contribute to a shared project when you can independently:
 - open a pull request with a useful description;
 - review another person's change constructively;
 - resolve a simple conflict while preserving both intended changes;
+- explain personal account security and safe credential management;
+- identify repository settings that affect access, branch protection and automation;
+- distinguish personal, repository and organization settings;
+- explain least privilege and who may administer a shared organization;
 - identify and remove sensitive data before it is committed;
 - explain how your work can be verified.
 
