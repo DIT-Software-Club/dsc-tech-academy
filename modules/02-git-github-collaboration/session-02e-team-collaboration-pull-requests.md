@@ -202,3 +202,10 @@ In a training repository:
 ## 15. Summary
 
 A pull request makes proposed changes visible and reviewable. A disciplined workflow connects requirements, focused branches, commits, tests, review, feedback and controlled integration.
+
+## 16. Official documentation
+
+- About pull requests: https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests
+- Reviewing proposed changes: https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests
+- Merging a pull request: https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/incorporating-changes-from-a-pull-request
+- About protected branches: https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches
