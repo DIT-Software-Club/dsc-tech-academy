@@ -207,3 +207,9 @@ Version control manages change and preserves history. Git is a distributed versi
 - Pro Git — What is Git?: https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F
 - Git reference: https://git-scm.com/docs
 - GitHub repositories overview: https://docs.github.com/en/repositories
+
+---
+
+## Continue to the next session
+
+You have completed **02A — Version Control, Git and GitHub Fundamentals**. Continue your learning in [02B — Install, Configure and Use Git Locally](session-02b-install-configure-git-locally.md). Review the key concepts and complete the practical exercise in this session before moving on.
