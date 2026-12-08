@@ -324,3 +324,9 @@ GitHub provides planning, documentation, publishing, automation, development env
 - GitHub Codespaces: https://docs.github.com/en/codespaces
 - GitHub Pages: https://docs.github.com/en/pages
 - GitHub Packages: https://docs.github.com/en/packages
+
+---
+
+## Continue to the next session
+
+You have completed **02L — The GitHub Platform: Development Tools, Services and Integrations**. Continue your learning in [02H — Integrated Collaborative Practical](session-02h-integrated-collaborative-practical.md). Review the key concepts and complete the practical exercise in this session before moving on.
