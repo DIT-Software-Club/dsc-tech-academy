@@ -17,6 +17,6 @@ Each assignment should explain its objective, tasks, requirements, constraints, 
 ## Published assignments
 
 - [Module 01 — Computing and Software Engineering Foundations](module-01-engineering-foundations-brief.md): explain foundational concepts, analyse a system, express an algorithm and apply the software development life cycle (SDLC).
-- [Module 06 — Version Control and Collaborative Development](module-06-git-github-collaboration-brief.md): demonstrate local Git, remote synchronization, branching, pull requests, review, conflict resolution and security practices.
+- [Module 02 — Version Control and Collaborative Development](module-02-git-github-collaboration-brief.md): demonstrate local Git, remote synchronization, branching, pull requests, review, conflict resolution and security practices.
 
 Check each assignment brief and course announcements for the submission method and deadline.
