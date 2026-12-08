@@ -198,7 +198,7 @@ Do not create or modify a real organization policy without authorization. If you
 - Organizations: https://docs.github.com/en/organizations
 - Organization roles: https://docs.github.com/en/organizations/managing-peoples-access-to-your-organization-with-roles
 - Predefined organization role permissions: https://docs.github.com/en/organizations/managing-peoples-access-to-your-organization-with-roles/permissions-of-predefined-organization-roles
-- Maintaining organization ownership continuity: https://docs.github.com/en/organizations/managing-peoples-access-to-your-organization-with-roles/maintaining-ownership-continuity-for-your-organization
+- Maintaining organization ownership continuity: https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/best-practices-for-organizations
 - Teams: https://docs.github.com/en/organizations/organizing-members-into-teams
 - Organization security: https://docs.github.com/en/organizations/keeping-your-organization-secure
 - Organization settings and policies: https://docs.github.com/en/organizations/managing-organization-settings
