@@ -498,7 +498,18 @@ DevOps is a set of cultural and technical practices that improve collaboration b
 
 DevOps is not merely a software tool or job title.
 
-### 9.6 How iterative and incremental development differ\n\nThese terms are related but describe different dimensions of development:\n\n- **Iterative** describes how a solution is refined through repeated cycles. Each cycle may revisit and improve existing capabilities.\n- **Incremental** describes how the product is delivered in separate additions. Each increment contributes new usable capability.\n\nA team can work iteratively without releasing every cycle to users, and it can deliver increments while also refining earlier work. Many modern teams combine both.\n\n**Example:** A first increment delivers event creation. A later increment adds registration. During both increments, the team may iteratively improve the event form after feedback.\n\n### 9.7 Comparison
+### 9.6 How iterative and incremental development differ
+
+These terms are related but describe different dimensions of development:
+
+- **Iterative** describes how a solution is refined through repeated cycles. Each cycle may revisit and improve existing capabilities.
+- **Incremental** describes how the product is delivered in separate additions. Each increment contributes new usable capability.
+
+A team can work iteratively without releasing every cycle to users, and it can deliver increments while also refining earlier work. Many modern teams combine both.
+
+**Example:** A first increment delivers event creation. A later increment adds registration. During both increments, the team may iteratively improve the event form after feedback.
+
+### 9.7 Comparison
 
 | Approach | Main characteristic | Main consideration |
 |---|---|---|
