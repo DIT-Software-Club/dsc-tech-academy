@@ -609,11 +609,24 @@ The program is syntactically valid and its comparison has a defined meaning. Whe
 
 ## 12. Variables, data types, operators and expressions
 
+These four ideas work together in almost every program. A variable gives a value a name, a data type describes the kind of value, an operator performs an operation, and an expression combines values and operators to produce a result.
+
 ### 12.1 Variables
 
-A **variable** is a named reference or storage abstraction used to work with a value in a program. The exact model differs between programming languages.
+#### Meaning
 
-Python example:
+A **variable** is a name that a program uses to refer to a value. In Python, assigning a value to a variable binds the name to an object. Other programming languages may use different storage and type models, so do not assume that every language handles variables in exactly the same way.
+
+#### Why variables are useful
+
+Variables allow a program to:
+- Keep values that will be used later.
+- Give meaningful names to information.
+- Reuse a value without writing it repeatedly.
+- Update program state as work progresses.
+- Make calculations and decisions easier to understand.
+
+#### Creating and using variables
 
 ```python
 learner_name = "Asha"
@@ -629,39 +642,72 @@ Asha
 78
 ```
 
-Explanation:
-- `learner_name` is a name associated with a string value.
-- `score` is a name associated with an integer value.
-- `print` displays each value.
+Line-by-line explanation:
+1. `learner_name = "Asha"` assigns the string value `"Asha"` to the name `learner_name`.
+2. `score = 78` assigns the integer value `78` to the name `score`.
+3. `print(learner_name)` displays the value currently referenced by `learner_name`.
+4. `print(score)` displays the value currently referenced by `score`.
 
-### 12.2 Naming variables
+The equals sign in an assignment statement (`=`) assigns a value; it does not ask whether two values are equal. Equality comparison uses `==`.
 
-Good names describe purpose.
+#### Reassignment
 
-Good examples:
-- `total_price`
-- `student_count`
-- `is_authenticated`
+A variable can be assigned a new value. In Python, the name then refers to the newly assigned value.
 
-Poor examples:
-- `x1` when the meaning is unclear.
-- `a` for a value used throughout a large program.
+```python
+balance = 10000
+balance = balance - 2500
+print(balance)
+```
 
-Python identifiers are case-sensitive: `score` and `Score` are different names.
+Expected output: `7500`
 
-### 12.3 Data types
+The second statement reads the current value of `balance`, subtracts `2500`, and assigns the result back to the same name. This is an example of updating program state.
 
-A **data type** classifies values and determines which operations are supported.
+#### Naming rules and conventions
 
-| Python type | Meaning | Example |
+Python variable names:
+- May contain letters, digits and underscores.
+- Must not begin with a digit.
+- Must not be a reserved Python keyword such as `if`, `for` or `class`.
+- Are case-sensitive: `score`, `Score` and `SCORE` are different names.
+- Should communicate the purpose of the value.
+
+Prefer `total_price` or `student_count` over unclear names such as `x1` or `abc`. Python convention commonly uses `snake_case` for variable names.
+
+#### Common mistakes
+
+| Mistake | Why it is a problem | Better approach |
 |---|---|---|
-| `int` | Integer number | `25` |
-| `float` | Floating-point number | `3.14` |
-| `str` | Text string | `"Hello"` |
-| `bool` | Boolean truth value | `True`, `False` |
-| `list` | Ordered, mutable collection | `[1, 2, 3]` |
+| Using a name that starts with a digit | It is not a valid Python identifier. | Start with a letter or underscore. |
+| Writing `Score` when the variable is `score` | Names are case-sensitive. | Use the same spelling and capitalization. |
+| Confusing `=` with `==` | Assignment and comparison have different purposes. | Use `=` to assign and `==` to compare. |
+| Choosing names such as `x` for everything | The program becomes difficult to understand. | Choose names that describe the value. |
 
-Example:
+**Check your understanding:** Create variables for a product name, unit price and quantity. Display each value, calculate a subtotal, then change the quantity and calculate the new subtotal.
+
+### 12.2 Data types
+
+#### Meaning
+
+A **data type** classifies a value and defines the kinds of operations that are meaningful for it. Types help a programming language determine how values are represented, checked and used.
+
+Different languages use different type systems. Python is dynamically typed: a name is not permanently declared with one type, although each value still has a type.
+
+#### Common Python built-in types
+
+| Type | Meaning | Example | Typical use |
+|---|---|---|---|
+| `int` | Integer number | `25` | Counts and whole-number quantities. |
+| `float` | Floating-point number | `3.14` | Measurements and decimal approximations. |
+| `str` | Text string | `"Hello"` | Names, messages and other text. |
+| `bool` | Boolean value | `True`, `False` | Conditions and logical decisions. |
+| `list` | Ordered, mutable collection | `[1, 2, 3]` | A sequence of items that may change. |
+| `tuple` | Ordered, immutable collection | `(1, 2, 3)` | A fixed sequence of items. |
+| `dict` | Key-value mapping | `{"name": "Asha"}` | Related values accessed by keys. |
+| `set` | Collection of unique elements | `{1, 2, 3}` | Membership checks and unique values. |
+
+#### Inspecting values and types
 
 ```python
 age = 20
@@ -675,54 +721,290 @@ print(type(name))
 print(type(is_active))
 ```
 
-The `type()` function reports the type of each value.
+Expected output:
 
-### 12.4 Operators
+```text
+<class 'int'>
+<class 'float'>
+<class 'str'>
+<class 'bool'>
+```
 
-Operators perform operations on values.
+`type()` returns the type of the supplied value. Use it when exploring unfamiliar data or diagnosing a type-related problem.
 
-**Arithmetic operators:**
+#### Why type matters
 
-| Operator | Meaning | Example | Result |
-|---|---|---|---:|
-| `+` | Addition | `5 + 2` | 7 |
-| `-` | Subtraction | `5 - 2` | 3 |
-| `*` | Multiplication | `5 * 2` | 10 |
-| `/` | Division | `5 / 2` | 2.5 |
-| `//` | Floor division | `5 // 2` | 2 |
-| `%` | Remainder | `5 % 2` | 1 |
-| `**` | Exponentiation | `5 ** 2` | 25 |
-
-**Comparison operators:** `==`, `!=`, `>`, `<`, `>=`, `<=`. They compare values and produce a Boolean result.
-
-**Logical operators:** `and`, `or`, `not`. They combine or reverse Boolean conditions.
-
-### 12.5 Expressions
-
-An **expression** is a combination of values, names and operators that is evaluated to produce a result.
-
-Examples:
+An operation may behave differently depending on the types involved:
 
 ```python
-subtotal = 2500 * 3
-is_adult = 20 >= 18
-can_enter = is_adult and True
+print(5 + 2)
+print("5" + "2")
+```
+
+Expected output:
+
+```text
+7
+52
+```
+
+The first expression adds two numbers. The second joins two strings; this operation is called concatenation. The visible characters look similar, but their types cause different behaviour.
+
+#### Type conversion
+
+**Type conversion** changes a value from one type to another when the conversion is supported.
+
+```python
+age_text = "20"
+age_number = int(age_text)
+next_year = age_number + 1
+print(next_year)
+```
+
+Expected output: `21`
+
+Common conversion functions include `int()`, `float()`, `str()` and `bool()`. Conversion can fail: for example, `int("twenty")` raises a `ValueError` because the text is not a valid integer representation.
+
+User input from Python's `input()` function is returned as a string, even when the user types digits:
+
+```python
+quantity_text = input("Enter quantity: ")
+quantity = int(quantity_text)
+print(quantity * 2)
+```
+
+If the user enters `4`, the output is `8`. If the user enters text such as `four`, conversion with `int()` fails. Later lessons will explore input validation and exception handling in more depth.
+
+#### Mutability: a useful distinction
+
+Some objects can be changed after creation; these are **mutable**. A Python list is mutable. A string and tuple are **immutable**: operations that appear to change them create a new value rather than changing the original object.
+
+```python
+items = ["book", "pen"]
+items.append("bag")
+print(items)
+
+message = "Hello"
+message = message + " there"
+print(message)
+```
+
+Expected output:
+
+```text
+['book', 'pen', 'bag']
+Hello there
+```
+
+The list is modified by `append()`. The string name is assigned a new string value after concatenation.
+
+#### Common mistakes
+
+- Treating a numeric string such as `"42"` as if it were the integer `42`.
+- Assuming `/` always produces an integer; Python's `/` produces a floating-point result.
+- Converting untrusted input without considering invalid values.
+- Assuming every collection type is mutable.
+
+**Check your understanding:** Identify the type of each value: `42`, `42.0`, `"42"`, `False`, `[4, 2]` and `{"score": 42}`. Explain why `42 + 1` and `"42" + "1"` produce different results.
+
+### 12.3 Operators
+
+#### Meaning
+
+An **operator** is a symbol or keyword that tells the language to perform an operation on one or more values. The values an operator works with are called operands.
+
+#### Arithmetic operators
+
+| Operator | Operation | Example | Result |
+|---|---|---|---:|
+| `+` | Addition | `5 + 2` | `7` |
+| `-` | Subtraction | `5 - 2` | `3` |
+| `*` | Multiplication | `5 * 2` | `10` |
+| `/` | Division | `5 / 2` | `2.5` |
+| `//` | Floor division | `5 // 2` | `2` |
+| `%` | Modulo (remainder) | `5 % 2` | `1` |
+| `**` | Exponentiation | `5 ** 2` | `25` |
+
+Floor division rounds the quotient down to the nearest integer value; with negative numbers, this is toward negative infinity. Modulo returns the remainder associated with floor division.
+
+#### Comparison operators
+
+Comparison operators compare values and produce a Boolean result (`True` or `False`).
+
+| Operator | Meaning | Example | Result |
+|---|---|---|---|
+| `==` | Equal to | `5 == 5` | `True` |
+| `!=` | Not equal to | `5 != 3` | `True` |
+| `>` | Greater than | `5 > 3` | `True` |
+| `<` | Less than | `5 < 3` | `False` |
+| `>=` | Greater than or equal to | `5 >= 5` | `True` |
+| `<=` | Less than or equal to | `3 <= 5` | `True` |
+
+#### Logical operators
+
+Logical operators combine or reverse Boolean conditions:
+
+- `and` is true only when both operands are true.
+- `or` is true when at least one operand is true.
+- `not` reverses a Boolean value.
+
+```python
+has_account = True
+email_verified = False
+print(has_account and email_verified)
+print(has_account or email_verified)
+print(not email_verified)
+```
+
+Expected output:
+
+```text
+False
+True
+True
+```
+
+Python's `and` and `or` use short-circuit evaluation: the second operand may not be evaluated if the first operand already determines the result. They can also return one of their operands rather than always returning a Boolean; in conditional expressions, their truth value is what matters.
+
+#### Assignment operators
+
+Assignment operators bind or update a variable:
+
+| Operator | Example | Equivalent idea |
+|---|---|---|
+| `=` | `score = 10` | Assign 10 to `score`. |
+| `+=` | `score += 2` | Add 2 and assign the result back. |
+| `-=` | `score -= 2` | Subtract 2 and assign the result back. |
+| `*=` | `score *= 2` | Multiply by 2 and assign the result back. |
+
+#### Operator precedence
+
+When an expression contains multiple operators, precedence rules determine which operations are evaluated first. Parentheses make the intended order explicit.
+
+```python
+result_without_parentheses = 2 + 3 * 4
+result_with_parentheses = (2 + 3) * 4
+print(result_without_parentheses)
+print(result_with_parentheses)
+```
+
+Expected output:
+
+```text
+14
+20
+```
+
+Multiplication has higher precedence than addition, so the first expression is `2 + (3 * 4)`. Parentheses change the order in the second expression.
+
+#### Common mistakes and safety checks
+
+- Using `=` when you mean to compare values with `==`.
+- Assuming `/` and `//` produce the same result.
+- Dividing by zero, which raises `ZeroDivisionError`.
+- Forgetting precedence rules in a long expression; use parentheses to make the intention clear.
+- Comparing values of incompatible types without checking the language's rules.
+
+**Check your understanding:** Write expressions to calculate a total cost, test whether a score is at least 50, and check whether a user is both registered and verified. Predict each result before running the expressions.
+
+### 12.4 Expressions
+
+#### Meaning
+
+An **expression** is a combination of literals, variables, operators, function calls or other language constructs that is evaluated to produce a value.
+
+Examples of expressions:
+
+- `5 + 3` produces `8`.
+- `price * quantity` produces a calculated amount when both names contain suitable numeric values.
+- `score >= 50` produces a Boolean result.
+- `name.upper()` calls a method and produces an uppercase string.
+
+#### How expressions are evaluated
+
+To understand an expression:
+1. Identify its values, variable names and function calls.
+2. Determine the type of each relevant value.
+3. Apply parentheses and operator precedence.
+4. Evaluate the operations according to the language rules.
+5. Identify the final value and its type.
+
+#### Worked example
+
+```python
+price = 2500
+quantity = 3
+discount = 1000
+subtotal = price * quantity
+total = subtotal - discount
+is_large_order = quantity >= 3
 
 print(subtotal)
-print(is_adult)
-print(can_enter)
+print(total)
+print(is_large_order)
 ```
 
 Expected output:
 
 ```text
 7500
-True
+6500
 True
 ```
 
----
+Explanation:
+- `price * quantity` multiplies 2500 by 3, producing 7500.
+- `subtotal - discount` subtracts 1000 from 7500, producing 6500.
+- `quantity >= 3` compares 3 with 3, producing `True`.
+- Each `print()` call displays the value produced by its argument expression.
 
+#### Expressions and statements
+
+An expression produces a value. A **statement** performs an action or controls execution. For example, `price * quantity` is an expression, while `total = price * quantity` is an assignment statement containing an expression.
+
+Understanding this distinction helps you read code and identify which parts calculate values and which parts carry out actions.
+
+#### Common mistakes
+
+- Forgetting that an expression's result has a type.
+- Misreading operator precedence.
+- Using a variable before assigning it, which can raise `NameError` in Python.
+- Building a valid expression that does not represent the required business rule.
+
+**Check your understanding:** Write an expression for the average of three test scores. Then write a Boolean expression that checks whether the average is at least 50. Test your expressions with values below, equal to and above 50.
+
+### 12.5 Integrated practice
+
+Use the concepts together in this small program:
+
+```python
+product_name = "Notebook"
+unit_price = 1500
+quantity = 4
+discount = 1000
+
+subtotal = unit_price * quantity
+total = subtotal - discount
+has_discount = discount > 0
+
+print("Product:", product_name)
+print("Subtotal:", subtotal)
+print("Total:", total)
+print("Discount applied:", has_discount)
+```
+
+Expected output:
+
+```text
+Product: Notebook
+Subtotal: 6000
+Total: 5000
+Discount applied: True
+```
+
+Verify the program by changing the quantity, unit price and discount. Predict the output first, run the program, then compare your prediction with the actual result. Consider what should happen if a discount is greater than the subtotal; the program currently permits a negative total, so a real checkout system would need an explicit business rule and validation.
+
+---
 ## 13. Control structures and control flow
 
 Control structures determine the order in which instructions execute.
