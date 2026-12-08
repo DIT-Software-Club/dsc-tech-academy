@@ -28,8 +28,10 @@ By the end, you should be able to:
 11. Explain personal account settings, profile, sign-in security, notifications, SSH keys, tokens and authorized applications.
 12. Explain repository settings, access roles, branch protection, rulesets, Actions, secrets, environments, integrations and security analysis.
 13. Explain organization membership, teams, roles, invitations, administrative policies and governance.
-14. Apply least privilege, secret protection, licensing and contribution practices.
-15. Complete a small team workflow and provide evidence of your contribution.
+14. Identify GitHub platform services including Gists, Discussions, Projects, Wiki, Pages, Releases, Packages, Actions, Codespaces and Marketplace.
+15. Distinguish GitHub Apps, OAuth Apps, webhooks, REST/GraphQL APIs and GitHub CLI.
+16. Apply least privilege, secret protection, licensing and contribution practices.
+17. Complete a small team workflow and provide evidence of your contribution.
 
 ## 3. Learning sequence
 
@@ -48,8 +50,9 @@ Study sessions in order. A session may take more than one meeting.
 | 06I | GitHub Account, Profile and Personal Settings | Secure and manage an individual GitHub account |
 | 06J | GitHub Repository Settings, Governance and Protection | Configure a repository safely and understand administrative controls |
 | 06K | GitHub Organizations, Teams and Administrative Settings | Manage shared ownership, membership, roles and organization governance |
+| 06L | The GitHub Platform: Development Tools, Services and Integrations | Understand the wider platform, developer tools and integration choices |
 
-Recommended order: complete 06A–06G first, study 06I–06K before administering real repositories or organizations, then complete 06H as an integrated practical. Settings sessions include observation and controlled practice; learners must not change settings on a real club repository without authorization.
+Recommended order: complete 06A–06G first, study 06I–06K before administering real repositories or organizations, and use 06L to understand the wider GitHub ecosystem, then complete 06H as an integrated practical. Settings sessions include observation and controlled practice; learners must not change settings on a real club repository without authorization.
 
 ## 4. Tools and environment
 
@@ -111,6 +114,7 @@ You are ready to contribute to a shared project when you can independently:
 - identify repository settings that affect access, branch protection and automation;
 - distinguish personal, repository and organization settings;
 - explain least privilege and who may administer a shared organization;
+- choose appropriate GitHub platform services and evaluate integration permissions, cost and security;
 - identify and remove sensitive data before it is committed;
 - explain how your work can be verified.
 
