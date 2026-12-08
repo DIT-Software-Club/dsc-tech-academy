@@ -32,6 +32,22 @@ This is a **front-end learning demonstration**, not a production student informa
 6. Refresh the page. Records remain in the same browser because this example uses local storage.
 7. Select **Clear saved records** to remove the demonstration data from that browser.
 
+## Verify the example
+
+Use fictional details only. Check each behaviour and record what actually happens:
+
+| Test | Action | Expected result |
+|---|---|---|
+| V-01 | Open the page with no saved records | The table shows the empty state and a count of zero. |
+| V-02 | Register a new fictional student | One row appears and the count becomes one. |
+| V-03 | Refresh the page | The saved demonstration record remains in the same browser. |
+| V-04 | Submit the same registration number with different letter casing | The duplicate is rejected and no second row is added. |
+| V-05 | Leave a required field empty | The browser prevents normal submission; the application also checks values. |
+| V-06 | Enter text that resembles HTML, such as `<b>Test</b>`, as a name | It is displayed as text, not interpreted as page markup. |
+| V-07 | Select **Clear saved records** and refresh | The table returns to the empty state and remains empty. |
+
+If a result differs, record the browser, steps and observed message. Do not mark a test as passed without performing it. Browser storage restrictions or private-browsing settings may affect persistence.
+
 ## Understand the files
 - **index.html** defines the page structure and form.
 - **styles.css** controls presentation.
