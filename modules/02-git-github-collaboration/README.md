@@ -88,18 +88,26 @@ When a command or setting is shown, understand:
 
 GitHub's interface, plan entitlements and feature names can change. If a control is unavailable or has moved, consult the linked current GitHub Docs. Do not assume every feature is available on every plan.
 
-## 6. Module practical work
+## 6. Practical examples and demonstrations
+
+Before attempting the practical lab or assignment, work through the [Campus Event Guide example](examples/campus-event-guide/README.md).
+
+This example provides a small set of real project files for practising the Git and GitHub workflow. It guides you through initializing a repository, making commits, connecting a remote, creating a branch, opening and reviewing a pull request, resolving a controlled merge conflict and inspecting repository settings safely.
+
+Open its HTML page in a browser, then follow the Git workflow using a disposable repository. The example deliberately keeps the application simple because the learning focus is version control and collaboration. It does not represent a production event platform.
+
+## 7. Module practical work
 
 Complete the [Git and GitHub Collaboration Lab](../../practical-labs/module-02-git-github-collaboration-lab.md). You will create a training repository, make commits, use branches, connect to GitHub, open a pull request, review a teammate's contribution and resolve a controlled conflict. The extended lab also includes a settings and permissions review using a disposable repository.
 
-## 7. Assignment and assessment
+## 8. Assignment and assessment
 
 - [Module 02 Assignment](../../assignments/module-02-git-github-collaboration-brief.md)
 - [Module 02 Assessment Rubric](../../assessments/module-02-git-github-collaboration-rubric.md)
 
 The assessment is based on demonstrated understanding and evidence, not merely having a GitHub account or copying commands.
 
-## 8. Completion checklist
+## 9. Completion checklist
 
 You are ready to contribute to a shared project when you can independently:
 - explain Git versus GitHub and the purpose of version control;
@@ -118,6 +126,6 @@ You are ready to contribute to a shared project when you can independently:
 - identify and remove sensitive data before it is committed;
 - explain how your work can be verified.
 
-## 9. What comes next
+## 10. What comes next
 
 Use these skills in later database, web, backend, mobile, security and project modules. Version control is not a one-time topic: use it consistently, practise reviewing changes and revisit the documentation as Git and GitHub evolve.
