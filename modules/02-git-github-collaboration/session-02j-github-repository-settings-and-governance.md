@@ -293,3 +293,9 @@ Repository settings define how a project is discovered, accessed, governed, prot
 - Rulesets: https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets
 - GitHub Actions settings: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-github-actions-settings-for-a-repository
 - Security and analysis: https://docs.github.com/en/code-security
+
+---
+
+## Continue to the next session
+
+You have completed **02J — GitHub Repository Settings, Governance and Protection**. Continue your learning in [02K — GitHub Organizations, Teams and Administrative Settings](session-02k-github-organizations-teams-and-enterprise-settings.md). Review the key concepts and complete the practical exercise in this session before moving on.
