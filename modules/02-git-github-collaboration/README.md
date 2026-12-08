@@ -39,18 +39,18 @@ Study sessions in the order below. A session may take more than one meeting.
 
 | Session | Topic | Main outcome |
 |---|---|---|
-| 02A | Version Control, Git and GitHub Fundamentals | Understand the problem, terminology and architecture |
-| 02B | Install, Configure and Use Git Locally | Create commits and inspect local history |
-| 02C | GitHub Repositories and Remote Synchronization | Create/clone repositories and synchronize work |
-| 02D | Branching, Merging and Conflict Resolution | Isolate and integrate work |
-| 02E | Team Collaboration and Pull Requests | Contribute through a reviewed workflow |
-| 02F | Issues, Projects, Markdown and Documentation | Organize and communicate work |
-| 02G | Repository Security and Professional Practices | Protect code, access and project integrity |
-| 02I | GitHub Account, Profile and Personal Settings | Secure and manage an individual GitHub account |
-| 02J | GitHub Repository Settings, Governance and Protection | Configure a repository safely and understand administrative controls |
-| 02K | GitHub Organizations, Teams and Administrative Settings | Manage shared ownership, membership, roles and organization governance |
-| 02L | The GitHub Platform: Development Tools, Services and Integrations | Understand the wider platform, developer tools and integration choices |
-| 02H | Integrated Collaborative Practical | Demonstrate the complete contributor workflow and apply the settings/platform knowledge |
+| 02A | [Version Control, Git and GitHub Fundamentals](session-02a-version-control-git-github-fundamentals.md) | Understand the problem, terminology and architecture |
+| 02B | [Install, Configure and Use Git Locally](session-02b-install-configure-git-locally.md) | Create commits and inspect local history |
+| 02C | [GitHub Repositories and Remote Synchronization](session-02c-github-repositories-and-remotes.md) | Create/clone repositories and synchronize work |
+| 02D | [Branching, Merging and Conflict Resolution](session-02d-branching-merging-conflicts.md) | Isolate and integrate work |
+| 02E | [Team Collaboration and Pull Requests](session-02e-team-collaboration-pull-requests.md) | Contribute through a reviewed workflow |
+| 02F | [Issues, Projects, Markdown and Documentation](session-02f-issues-projects-markdown-documentation.md) | Organize and communicate work |
+| 02G | [Repository Security and Professional Practices](session-02g-repository-security-and-professional-practices.md) | Protect code, access and project integrity |
+| 02I | [GitHub Account, Profile and Personal Settings](session-02i-github-account-profile-and-personal-settings.md) | Secure and manage an individual GitHub account |
+| 02J | [GitHub Repository Settings, Governance and Protection](session-02j-github-repository-settings-and-governance.md) | Configure a repository safely and understand administrative controls |
+| 02K | [GitHub Organizations, Teams and Administrative Settings](session-02k-github-organizations-teams-and-enterprise-settings.md) | Manage shared ownership, membership, roles and organization governance |
+| 02L | [The GitHub Platform: Development Tools, Services and Integrations](session-02l-github-platform-features-and-integrations.md) | Understand the wider platform, developer tools and integration choices |
+| 02H | [Integrated Collaborative Practical](session-02h-integrated-collaborative-practical.md) | Demonstrate the complete contributor workflow and apply the settings/platform knowledge |
 
 Recommended order: complete 02A–02G first, then study 02I–02K before administering real repositories or organizations. Study 02L to understand the wider GitHub ecosystem. Finish with 02H as the integrated practical. Settings sessions include observation and controlled practice; learners must not change settings on a real club repository without authorization.
 
