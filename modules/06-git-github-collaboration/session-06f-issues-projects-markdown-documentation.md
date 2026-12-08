@@ -137,24 +137,24 @@ Inline code uses single backticks: `git status`.
 
 Fenced code blocks use three backticks and may identify a language:
 
-```markdown
+````markdown
 ```bash
 git status
 ```
-```
+````
 
 Use the appropriate language label so code is readable. Do not place real secrets in examples.
 
 ### 7.6 Tables and blockquotes
 
-```markdown
+````markdown
 | Command | Purpose |
 |---|---|
 | git status | Inspect working tree |
 | git log | Inspect history |
 
 > A short quotation or important note.
-```
+````
 
 Keep tables small enough to read on mobile devices.
 
