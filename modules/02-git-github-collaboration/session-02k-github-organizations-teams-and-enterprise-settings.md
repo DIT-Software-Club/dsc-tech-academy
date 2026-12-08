@@ -4,7 +4,7 @@
 
 GitHub supports individual accounts and organizations. An organization is a shared account space for teams, repositories, policies and collaboration. It is useful for clubs, companies, open-source communities and institutions that need shared ownership instead of relying on one person's account.
 
-This session explains organization structure, membership, teams, roles, invitations, security policies and governance. Enterprise-level controls are introduced conceptually; they may not be available to every organization or plan.
+This session explains organization structure, membership, teams, roles, invitations, security policies and governance. Enterprise-level controls are introduced conceptually; they may not be available to every organization or plan. Enterprise administrators manage enterprise-wide settings, which are distinct from organization-owner controls. A learner should not expect to see enterprise settings unless they have access to an eligible enterprise account and the required role.
 
 ## 2. Learning objectives
 
@@ -66,11 +66,15 @@ Organization roles govern organization-level actions. Repository roles govern ac
 Organization owners should assign only the authority required. GitHub may provide predefined roles and custom organization roles depending on plan and configuration.
 
 Examples of delegated responsibilities can include:
-- security management;
-- billing management;
-- GitHub App management;
-- moderation;
-- team maintenance.
+- **Security manager:** manages eligible organization security policies and alerts.
+- **Billing manager:** manages billing and subscription information.
+- **GitHub App manager:** manages organization-owned GitHub App registrations where supported.
+- **Moderator:** helps manage community interactions where supported.
+- **Team maintainer:** manages aspects of a specific team.
+- **CI/CD administrator:** manages Actions-related administration where this predefined role is available.
+- **Repository access roles:** organization-wide read, triage, write, maintain or admin permissions may be assignable where supported.
+
+The exact predefined roles and permissions depend on the GitHub product, plan and current configuration. Custom organization roles are an Enterprise Cloud capability. Consult the current permissions matrix before assigning a role; role names alone are not a substitute for reviewing the actual permissions.
 
 Do not assume that a person with Write access to one repository can change organization settings.
 
@@ -193,6 +197,8 @@ Do not create or modify a real organization policy without authorization. If you
 
 - Organizations: https://docs.github.com/en/organizations
 - Organization roles: https://docs.github.com/en/organizations/managing-peoples-access-to-your-organization-with-roles
+- Predefined organization role permissions: https://docs.github.com/en/organizations/managing-peoples-access-to-your-organization-with-roles/permissions-of-predefined-organization-roles
+- Maintaining organization ownership continuity: https://docs.github.com/en/organizations/managing-peoples-access-to-your-organization-with-roles/maintaining-ownership-continuity-for-your-organization
 - Teams: https://docs.github.com/en/organizations/organizing-members-into-teams
 - Organization security: https://docs.github.com/en/organizations/keeping-your-organization-secure
 - Organization settings and policies: https://docs.github.com/en/organizations/managing-organization-settings
