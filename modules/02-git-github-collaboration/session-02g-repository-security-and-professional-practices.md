@@ -193,3 +193,9 @@ Secure collaboration requires secret protection, least-privilege access, careful
 - About secret scanning: https://docs.github.com/en/code-security/secret-scanning/introduction/about-secret-scanning
 - About dependency review: https://docs.github.com/en/code-security/supply-chain-security/understanding-your-software-supply-chain/about-dependency-review
 - Secure use reference for GitHub Actions: https://docs.github.com/en/actions/security-for-github-actions/security-guides/security-hardening-for-github-actions
+
+---
+
+## Continue to the next session
+
+You have completed **02G — Repository Security and Professional Practices**. Continue your learning in [02I — GitHub Account, Profile and Personal Settings](session-02i-github-account-profile-and-personal-settings.md). Review the key concepts and complete the practical exercise in this session before moving on.
