@@ -206,3 +206,9 @@ An organization provides shared ownership, membership, teams, repositories and g
 - Teams: https://docs.github.com/en/organizations/organizing-members-into-teams
 - Organization security: https://docs.github.com/en/organizations/keeping-your-organization-secure
 - Organization settings and policies: https://docs.github.com/en/organizations/managing-organization-settings
+
+---
+
+## Continue to the next session
+
+You have completed **02K — GitHub Organizations, Teams and Administrative Settings**. Continue your learning in [02L — The GitHub Platform: Development Tools, Services and Integrations](session-02l-github-platform-features-and-integrations.md). Review the key concepts and complete the practical exercise in this session before moving on.
