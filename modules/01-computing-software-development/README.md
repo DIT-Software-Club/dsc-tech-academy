@@ -86,4 +86,4 @@ After completing these foundations, continue to programming logic and problem-so
 - [Learner glossary](../../GLOSSARY.md): look up unfamiliar technical terms.
 - [Learning resources](../../resources/README.md): explore further reading and official documentation.
 
-The separate facilitator teaching guide is not part of the learner study sequence.
+Facilitator-only teaching material is kept separately from the learner study sequence in the [facilitator guides directory](../../facilitator-guides/README.md).
