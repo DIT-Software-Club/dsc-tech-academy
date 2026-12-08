@@ -94,4 +94,3 @@ After completing Module 01, continue to [Module 02 — Version Control and Colla
 - [Learner glossary](../../GLOSSARY.md): look up unfamiliar technical terms.
 - [Learning resources](../../resources/README.md): explore further reading and official documentation.
 
-Facilitator-only teaching material is kept separately from the learner study sequence in the [facilitator guides directory](../../facilitator-guides/README.md).
