@@ -239,3 +239,9 @@ Issues describe and track work. Projects help organize it. Pull requests propose
 - About GitHub Projects: https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects
 - Basic writing and formatting syntax: https://docs.github.com/en/get-started/writing-on-github
 - About READMEs: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes
+
+---
+
+## Continue to the next session
+
+You have completed **02F — Issues, Projects, Markdown and Documentation**. Continue your learning in [02G — Repository Security and Professional Practices](session-02g-repository-security-and-professional-practices.md). Review the key concepts and complete the practical exercise in this session before moving on.
