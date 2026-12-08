@@ -209,3 +209,9 @@ A pull request makes proposed changes visible and reviewable. A disciplined work
 - Reviewing proposed changes: https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests
 - Merging a pull request: https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/incorporating-changes-from-a-pull-request
 - About protected branches: https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches
+
+---
+
+## Continue to the next session
+
+You have completed **02E — Team Collaboration and Pull Requests**. Continue your learning in [02F — Issues, Projects, Markdown and Documentation](session-02f-issues-projects-markdown-documentation.md). Review the key concepts and complete the practical exercise in this session before moving on.
