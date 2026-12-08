@@ -74,7 +74,7 @@ Use only accounts, devices, networks and systems that you own or have explicit p
 
 ## 8. Prepare for collaborative projects
 
-Before contributing to a shared team repository, study [Module 06 — Version Control & Collaborative Development with Git and GitHub](modules/06-git-github-collaboration/README.md). It starts with the fundamentals and covers local Git, GitHub repositories, branches, pull requests, reviews, merge conflicts, documentation and repository security. Complete its practical lab and demonstrate the workflow in a training repository before working in an important shared project.
+After completing Module 01, study [Module 02 — Version Control & Collaborative Development with Git and GitHub](modules/02-git-github-collaboration/README.md). It starts with the fundamentals and covers local Git, GitHub repositories, branches, pull requests, reviews, merge conflicts, documentation and repository security. Complete its practical lab and demonstrate the workflow in a training repository before working in an important shared project.
 
 ## 9. Begin learning
 
