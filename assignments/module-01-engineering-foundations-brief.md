@@ -15,7 +15,7 @@ Complete the [Module 01 System Analysis Lab](../practical-labs/module-01-system-
 Choose a simple problem, define its inputs, outputs and constraints, write pseudocode and create at least four test cases. Then implement the solution in Python 3, run it, modify at least one part and test the modified version. Include the code, the test inputs, expected outputs and actual outputs. If you cannot access a Python environment, submit the complete code and manually trace at least four test cases; clearly label the program as not executed and do not claim that it ran.
 
 ### Task 4 — Apply the SDLC
-For a small application idea, identify its stakeholders and their needs, scope, at least three functional requirements, at least two quality or security requirements, one proposed design artefact, a testing approach, a deployment concern and a maintenance need. Also identify at least four relevant software team roles, describe each role's responsibility and explain how those roles would coordinate and share responsibility for quality.
+For a small application idea, identify its stakeholders and their needs, scope, at least three functional requirements, at least two quality or security requirements, one proposed design artefact, a testing approach, a deployment concern and a maintenance need.
 
 ### Task 5 — Team roles and collaboration
 
