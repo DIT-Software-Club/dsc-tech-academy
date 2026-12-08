@@ -128,5 +128,19 @@ Keep evidence of:
 - a short settings/security review;
 - a reflection explaining what you learned.
 
+## Verify your work
+
+After completing the workflow, verify the actual repository state rather than relying only on command success:
+
+1. Run `git status` and confirm there are no unintended uncommitted changes.
+2. Run `git log --oneline --graph --decorate --all` and identify the starter commit, feature commits and merge history.
+3. Run `git diff --check` to check for whitespace errors in the current diff.
+4. Open the GitHub repository and confirm the expected files and branches are present.
+5. Open the pull request and confirm its base branch, changed files, review discussion and merge status.
+6. After the conflict exercise, inspect `events.md` and confirm the agreed final content is present with no conflict markers.
+7. Reopen `index.html` in a browser and confirm the static sample page still displays its title and two fictional event cards.
+
+Record what you actually verified. A clean local status does not by itself prove that the remote repository or pull request is correct.
+
 ## Important
 This is a starter repository for practising Git and GitHub. The sample event information is fictional. It is not a production event platform. The example is not an assignment answer: complete the Module 02 lab and assignment independently.
