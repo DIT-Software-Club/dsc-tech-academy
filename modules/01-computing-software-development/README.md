@@ -67,7 +67,7 @@ Keep evidence as you work through the module:
 - Clear explanations of key terms in your own words.
 - A labelled system diagram showing a normal flow and a possible failure flow.
 - A comparison of software categories and programming paradigms.
-- A short software development life cycle (SDLC) brief for a simple application.
+- A short software development life cycle (SDLC) brief for a simple application, including relevant team roles and how they collaborate.
 - Completed exercises and a practical system analysis.
 
 ## 8. Check your understanding
