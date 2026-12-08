@@ -76,7 +76,7 @@ Check whether you can explain concepts without simply repeating definitions, app
 
 ## 9. What to study next
 
-After completing these foundations, continue to programming logic and problem-solving. Use the [overall learning roadmap](../../roadmap/overall-learning-roadmap.md) to see how the next topics connect.
+After completing Module 01, continue to [Module 02 — Version Control and Collaborative Development with Git and GitHub](../02-git-github-collaboration/README.md). Learn how to manage changes and collaborate safely before contributing to shared projects. The [overall learning roadmap](../../roadmap/overall-learning-roadmap.md) shows how programming logic and later topics fit into the wider learning journey.
 
 ## 10. Other learning materials
 
