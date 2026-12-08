@@ -17,7 +17,8 @@ The academy covers more than web development. You can build broad foundations be
 1. **[Start here](START-HERE.md)** to understand how to use the repository.
 2. **[Explore the learning roadmap](roadmap/overall-learning-roadmap.md)** to see how topics connect.
 3. **[Explore learning paths](roadmap/learning-paths.md)** when you are ready to focus on an area.
-4. **[Begin Module 01](modules/01-computing-software-development/README.md)** and build your foundations.
+4. **[Begin Module 01](modules/01-computing-software-development/README.md)**
+5. **[Continue to Module 02 — Git & GitHub](modules/02-git-github-collaboration/README.md)** to learn version control and team collaboration. and build your foundations.
 5. **Practise what you learn** through [practical labs](practical-labs/README.md), [assignments](assignments/README.md), [assessments](assessments/README.md) and [projects](projects/README.md).
 6. **[Look up unfamiliar terms](GLOSSARY.md)** whenever you need clarification.
 
