@@ -227,7 +227,11 @@ Open your own GitHub account settings and make a private checklist. Do not submi
 5. Does changing your GitHub email rewrite the author email in old commits?
 6. What steps would you take after noticing an unfamiliar active session?
 
-## 15. Official documentation
+## 15. Summary
+
+Your GitHub account represents your individual identity and controls sign-in, profile information, notifications and access credentials. Keep public profile details intentional, protect private keys and tokens, enable strong authentication with secure recovery, and review sessions and application authorizations. Git commit identity is metadata and is separate from account authentication.
+
+## 16. Official documentation
 
 - Account settings: https://docs.github.com/en/account-and-profile
 - Securing your account: https://docs.github.com/en/authentication/keeping-your-account-and-data-secure
