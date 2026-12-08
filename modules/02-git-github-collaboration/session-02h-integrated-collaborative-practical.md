@@ -231,3 +231,12 @@ A learner should be able to explain their own work without relying on another te
 ## 17. Summary
 
 This practical demonstrates how version control supports teamwork and how GitHub's wider platform supports project delivery. It connects task definition, local development, commits, branches, remote synchronization, pull requests, review, conflict resolution, documentation, account security, repository governance, organization permissions and informed platform choices.
+
+## 18. Official documentation
+
+- GitHub Skills: https://skills.github.com/
+- About pull requests: https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests
+- About protected branches: https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches
+- About repository rulesets: https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets
+- Organization roles: https://docs.github.com/en/organizations/managing-peoples-access-to-your-organization-with-roles
+- GitHub code security: https://docs.github.com/en/code-security
