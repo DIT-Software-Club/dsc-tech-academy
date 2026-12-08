@@ -2,11 +2,11 @@
 
 ## 1. Purpose
 
-This lab gives you guided practice with local Git, GitHub remotes, branches, commits, pull requests, review and conflict resolution. Use a dedicated training repository. Do not practise destructive operations in a real project.
+This lab gives you guided practice with local Git, GitHub remotes, branches, commits, pull requests, review, conflict resolution and a controlled review of GitHub settings. Use a dedicated training repository. Do not practise destructive operations in a real project.
 
 ## 2. Learning outcomes
 
-By the end, you should be able to demonstrate the complete basic collaboration workflow and explain what each step changes.
+By the end, you should be able to demonstrate the complete basic collaboration workflow, inspect major GitHub settings and explain what each operation or setting changes.
 
 ## 3. Prerequisites
 
@@ -18,11 +18,13 @@ By the end, you should be able to demonstrate the complete basic collaboration w
 
 ## 4. Lab safety
 
-- Never commit real passwords, tokens, private keys or personal records.
+- Never commit real passwords, tokens, private keys, recovery codes or personal records.
 - Do not force-push or use destructive reset/clean commands for this lab.
 - Check the repository URL and branch before pushing.
 - Use a training repository, not the club's production or important shared repository.
 - Do not grant broad permissions merely to make the exercise easier.
+- Do not change real account, organization or repository security settings without authorization.
+- Use dummy values for secrets and variables; never create a real credential for the exercise.
 
 ## 5. Part A — Create a local repository
 
@@ -113,7 +115,54 @@ Use a disposable file in the training repository.
 
 **Expected result:** the final file contains the intended combined content and no conflict markers.
 
-## 11. Part G — Security review
+## 11. Part G — GitHub settings inspection
+
+This part is a guided audit, not permission to alter important settings.
+
+### G1. Personal account settings
+
+Open your own profile menu and inspect account settings. Record whether you can locate:
+- public profile and profile README controls;
+- verified email and public email visibility;
+- password, passkey or 2FA settings;
+- recovery methods;
+- SSH keys and signing keys;
+- personal access tokens;
+- active sessions and authorized applications;
+- notification preferences and appearance/accessibility preferences.
+
+Do not copy secret values, recovery codes, token names that reveal confidential systems, or private account details into the report. You may simply record whether a control exists and explain its purpose.
+
+### G2. Repository settings
+
+In your training repository, inspect:
+- General: name, description, visibility, default branch and feature toggles;
+- Access: collaborators, teams and roles;
+- Branches/rulesets: protections, reviews, checks and bypass permissions;
+- Pull requests: merge methods and branch cleanup;
+- Actions: allowed workflows and `GITHUB_TOKEN` permissions;
+- Secrets and variables: understand the difference; use no real values;
+- Environments: understand deployment approvals and environment-specific controls;
+- Webhooks: identify the purpose and security implications;
+- Security and analysis: dependency graph, Dependabot, secret scanning and code scanning availability;
+- Pages, releases, archive, transfer and deletion.
+
+For each area, write one sentence explaining its purpose and one risk of poor configuration. Do not enable a paid or security-sensitive feature without understanding its effect.
+
+### G3. Organization settings
+
+If you have authorized read access to an organization, inspect:
+- owners, members and outside collaborators;
+- teams, team maintainers and repository access;
+- pending invitations;
+- organization roles;
+- 2FA and other authentication policies;
+- repository creation and member privileges;
+- Actions and security policies.
+
+If you do not have access, use the session explanation and mark the item **not accessible for this exercise**. Never attempt to bypass permissions.
+
+## 12. Part H — Security review
 
 Check:
 - no real credentials are present;
@@ -122,11 +171,13 @@ Check:
 - repository visibility is intentional;
 - contributor permissions are appropriate;
 - README and screenshots contain no private data;
-- the repository license, if present, is understood.
+- the repository license, if present, is understood;
+- personal account recovery and 2FA are configured appropriately;
+- no unknown application or SSH key is authorized.
 
 If a real credential is accidentally exposed, stop and rotate/revoke it immediately. Do not rely on deleting the file.
 
-## 12. Verification checklist
+## 13. Verification checklist
 
 - [ ] Git version and identity configuration verified.
 - [ ] Local repository initialized and inspected.
@@ -139,9 +190,12 @@ If a real credential is accidentally exposed, stop and rotate/revoke it immediat
 - [ ] Pull request opened with a clear description.
 - [ ] Teammate review completed or individual alternative documented.
 - [ ] Controlled conflict resolved and checked.
+- [ ] Personal account settings reviewed without exposing secrets.
+- [ ] Repository settings reviewed.
+- [ ] Organization settings reviewed or marked inaccessible.
 - [ ] Security review completed.
 
-## 13. Troubleshooting
+## 14. Troubleshooting
 
 - **Authentication error:** verify HTTPS credential manager or SSH setup using official GitHub documentation.
 - **Permission denied:** confirm that your GitHub account has the required repository role.
@@ -150,7 +204,8 @@ If a real credential is accidentally exposed, stop and rotate/revoke it immediat
 - **Cannot switch branch:** inspect uncommitted changes and preserve them before switching.
 - **Conflict remains:** run `git status`, inspect every conflicted file and remove all markers before staging.
 - **Nothing to commit:** inspect status and verify that the intended file was actually changed.
+- **Settings option unavailable:** check your role, repository owner, organization policy, plan and current GitHub documentation. Do not assume the feature is broken.
 
-## 14. Lab report
+## 15. Lab report
 
-Submit the repository URL, commit history, feature branch name, PR link, review summary, conflict-resolution explanation, security checklist and a short reflection. Include command output or screenshots where useful, with personal information and secrets redacted.
+Submit the repository URL, commit history, feature branch name, PR link, review summary, conflict-resolution explanation, settings audit table, security checklist and a short reflection. Include command output or screenshots where useful, with personal information and secrets redacted.
