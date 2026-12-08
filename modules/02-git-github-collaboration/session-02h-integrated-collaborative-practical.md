@@ -240,3 +240,9 @@ This practical demonstrates how version control supports teamwork and how GitHub
 - About repository rulesets: https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets
 - Organization roles: https://docs.github.com/en/organizations/managing-peoples-access-to-your-organization-with-roles
 - GitHub code security: https://docs.github.com/en/code-security
+
+---
+
+## Module 02 completion
+
+You have reached the final session of Module 02. Return to the [Module 02 overview](README.md) to review the learning outcomes, then complete the [Git and GitHub Collaboration Lab](../../practical-labs/module-02-git-github-collaboration-lab.md), the [Module 02 assignment](../../assignments/module-02-git-github-collaboration-brief.md) and the [assessment rubric](../../assessments/module-02-git-github-collaboration-rubric.md). You should be able to explain and demonstrate the workflow independently, not merely reproduce commands.
