@@ -271,7 +271,21 @@ Using a disposable training repository, inspect and document:
 
 For each setting, write its purpose, who can change it, the risk of a poor configuration and the choice made for the training repository. Do not change settings in an important organization repository without authorization.
 
-## 15. Official documentation
+## 15. Knowledge check
+
+1. What is the difference between public, private and internal repository visibility?
+2. Why should you inspect commit history before making a repository public?
+3. How do repository roles differ from organization roles?
+4. What is the purpose of branch protection or a ruleset?
+5. Why should workflow token permissions be limited?
+6. What is the difference between a repository secret and a repository variable?
+7. Why are archive, transfer and deletion high-impact operations?
+
+## 16. Summary
+
+Repository settings define how a project is discovered, accessed, governed, protected and integrated with other services. Apply least privilege, protect the default branch, review automation permissions and understand the effects of visibility or ownership changes. Use a disposable repository for practice and verify plan eligibility and organization policy before making changes.
+
+## 17. Official documentation
 
 - Repository settings: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features
 - Repository roles: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/managing-repository-settings
