@@ -126,8 +126,10 @@ This is a paragraph.
 ```markdown
 [Git documentation](https://git-scm.com/doc)
 
-![Description of image](images/architecture.png)
+![Git collaboration workflow](images/git-collaboration-flow.svg)
 ```
+
+The example image is included in this module's `images` directory. Use meaningful alternative text and do not add images that expose private information or credentials.
 
 Use meaningful link text and useful image alternative text. Do not add an image that exposes private information or credentials.
 
