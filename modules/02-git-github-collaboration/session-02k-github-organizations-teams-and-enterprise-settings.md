@@ -71,7 +71,7 @@ Examples of delegated responsibilities can include:
 - **GitHub App manager:** manages organization-owned GitHub App registrations where supported.
 - **Moderator:** helps manage community interactions where supported.
 - **Team maintainer:** manages aspects of a specific team.
-- **CI/CD administrator:** manages Actions-related administration where this predefined role is available.
+- **CI/CD admin:** manages Actions-related administration where this predefined role is available.
 - **Repository access roles:** organization-wide read, triage, write, maintain or admin permissions may be assignable where supported.
 
 The exact predefined roles and permissions depend on the GitHub product, plan and current configuration. Custom organization roles are an Enterprise Cloud capability. Consult the current permissions matrix before assigning a role; role names alone are not a substitute for reviewing the actual permissions.
