@@ -10,8 +10,9 @@ Labs turn concepts into observable skills. Every lab should state its objective,
 - Record environment details and errors for reproducibility.
 - Ensure screenshots/logs do not expose sensitive information.
 
-## Module 01 lab
-- [Module 01 — Analyse a Digital System](module-01-system-analysis-lab.md): analyse a familiar application, draw its system model, identify failure cases and design tests.
+## Published labs
 
-## Future labs
-Additional labs will be added alongside their relevant modules. A roadmap topic is not a published practical until its lab instructions and verification criteria are available.
+- [Module 01 — Analyse a Digital System](module-01-system-analysis-lab.md): analyse a familiar application, draw its system model, identify failure cases and design tests.
+- [Module 06 — Git and GitHub Collaboration](module-06-git-github-collaboration-lab.md): practise local Git, remotes, branches, pull requests, reviews, conflict resolution and repository security.
+
+A roadmap topic is not a published practical until its lab instructions and verification criteria are available.
