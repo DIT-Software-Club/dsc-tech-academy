@@ -185,3 +185,11 @@ Do not test secret detection by committing a real credential. Use clearly fake p
 ## 15. Summary
 
 Secure collaboration requires secret protection, least-privilege access, careful licensing, trusted dependencies, reviewed automation and responsible communication. Rotate exposed credentials immediately; do not rely on deleting a file or rewriting history alone.
+
+## 16. Official documentation
+
+- Keeping your repository secure: https://docs.github.com/en/code-security
+- Removing sensitive data from a repository: https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository
+- About secret scanning: https://docs.github.com/en/code-security/secret-scanning/introduction/about-secret-scanning
+- About dependency review: https://docs.github.com/en/code-security/supply-chain-security/understanding-your-software-supply-chain/about-dependency-review
+- Secure use reference for GitHub Actions: https://docs.github.com/en/actions/security-for-github-actions/security-guides/security-hardening-for-github-actions
