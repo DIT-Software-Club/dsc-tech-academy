@@ -232,3 +232,10 @@ In a training repository:
 ## 14. Summary
 
 Issues describe and track work. Projects help organize it. Pull requests propose changes. Markdown makes repository communication readable, while README and policy files help people understand, use and contribute to a project.
+
+## 15. Official documentation
+
+- About issues: https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues
+- About GitHub Projects: https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects
+- Basic writing and formatting syntax: https://docs.github.com/en/get-started/writing-on-github
+- About READMEs: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes
