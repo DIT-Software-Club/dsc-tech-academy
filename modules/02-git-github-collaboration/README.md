@@ -126,6 +126,8 @@ You are ready to contribute to a shared project when you can independently:
 - identify and remove sensitive data before it is committed;
 - explain how your work can be verified.
 
+Facilitator preparation material is maintained separately in the [Module 02 instructor guide](../../facilitator-guides/module-02-instructor-guide.md). It is not part of the learner study sequence.
+
 ## 10. What comes next
 
 Use these skills in later database, web, backend, mobile, security and project modules. Version control is not a one-time topic: use it consistently, practise reviewing changes and revisit the documentation as Git and GitHub evolve.
