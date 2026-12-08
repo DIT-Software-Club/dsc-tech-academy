@@ -282,3 +282,9 @@ You installed and configured Git, created a local repository, staged selected ch
 - Pro Git book — Getting Started: https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
 - Git configuration: https://git-scm.com/docs/git-config
 - Git ignore: https://git-scm.com/docs/gitignore
+
+---
+
+## Continue to the next session
+
+You have completed **02B — Install, Configure and Use Git Locally**. Continue your learning in [02C — GitHub Repositories and Remote Synchronization](session-02c-github-repositories-and-remotes.md). Review the key concepts and complete the practical exercise in this session before moving on.
