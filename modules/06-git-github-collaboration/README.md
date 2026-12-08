@@ -1,0 +1,104 @@
+# Module 06 — Version Control & Collaborative Development with Git and GitHub
+
+**Level:** Beginner to intermediate  
+**Prerequisites:** Basic computer use, files and folders, and introductory programming concepts. No previous Git experience is required.  
+**Position in the roadmap:** Stage 2 — Core Engineering Skills
+
+## 1. Why this module matters
+
+Software is rarely built in one sitting or by one person. Developers change files, experiment, correct defects, review each other's work and combine contributions. Without a reliable way to record and coordinate those changes, teams can overwrite work, lose history, introduce avoidable errors or expose sensitive information.
+
+This module teaches version control with Git and collaborative development using GitHub. Git is the version control system that records changes. GitHub is a hosting and collaboration platform built around Git repositories. They work together, but they are not the same thing.
+
+You will first learn the concepts and local Git workflow, then connect a local repository to GitHub, collaborate through branches and pull requests, handle conflicts, review changes and protect a repository.
+
+## 2. Learning outcomes
+
+By the end, you should be able to:
+1. Explain version control and distinguish local, centralized and distributed approaches.
+2. Explain Git's repository, commit, snapshot, history, working tree, staging area, branch, tag, remote and HEAD concepts.
+3. Install and configure Git safely and verify your setup.
+4. Create, inspect, stage, commit and navigate a local repository using the command line.
+5. Explain GitHub, create a repository, clone it and connect local and remote repositories.
+6. Use branches to isolate work and merge completed changes.
+7. Synchronize work with fetch, pull and push, and explain the difference.
+8. Open, describe, review and update pull requests.
+9. Diagnose and resolve ordinary merge conflicts without discarding another contributor's work.
+10. Use issues, discussions, project boards, Markdown and repository documentation appropriately.
+11. Apply access control, secret protection, licensing and contribution practices.
+12. Complete a small team workflow and provide evidence of your contribution.
+
+## 3. Learning sequence
+
+Study the sessions in order. A session may take more than one meeting.
+
+| Session | Topic | Main outcome |
+|---|---|---|
+| 06A | Version Control, Git and GitHub Fundamentals | Understand the problem, terminology and architecture |
+| 06B | Install, Configure and Use Git Locally | Create commits and inspect local history |
+| 06C | GitHub Repositories and Remote Synchronization | Connect local and remote repositories safely |
+| 06D | Branching, Merging and Conflict Resolution | Isolate and integrate work |
+| 06E | Team Collaboration and Pull Requests | Contribute through a reviewed workflow |
+| 06F | Issues, Projects, Markdown and Documentation | Organize and communicate work |
+| 06G | Repository Security and Professional Practices | Protect code, access and project integrity |
+| 06H | Integrated Collaborative Practical | Demonstrate the complete workflow |
+
+## 4. Tools and environment
+
+Required:
+- A computer with a supported operating system.
+- Git installed from the official Git website.
+- A terminal: PowerShell on Windows, Terminal on macOS, or a shell on Linux.
+- A GitHub account and internet access for remote collaboration.
+- A text editor or IDE.
+
+Optional:
+- GitHub Desktop as a graphical interface. It can help visualize changes, but it does not replace understanding Git concepts and commands.
+- An IDE's built-in Git interface. Learn the underlying operations before relying on buttons.
+
+Official references:
+- Git: https://git-scm.com/doc
+- Git book: https://git-scm.com/book/en/v2
+- GitHub Docs: https://docs.github.com/
+- GitHub Skills: https://skills.github.com/
+
+## 5. How to study
+
+For each session, read the explanation before running commands. Use a disposable practice folder or training repository. Type commands yourself, inspect their output and deliberately make small mistakes in a safe environment to learn diagnosis. Never experiment with destructive commands in a valuable project.
+
+When a command is shown, understand:
+- what it does;
+- where it operates;
+- whether it changes files, Git history or a remote repository;
+- what output or state change to expect;
+- how to verify the result;
+- how to recover safely if the result differs.
+
+## 6. Module practical work
+
+Complete the [Git and GitHub Collaboration Lab](../../practical-labs/module-06-git-github-collaboration-lab.md). You will create a training repository, make commits, use branches, connect to GitHub, open a pull request, review a teammate's contribution and resolve a controlled conflict.
+
+## 7. Assignment and assessment
+
+- [Module 06 Assignment](../../assignments/module-06-git-github-collaboration-brief.md)
+- [Module 06 Assessment Rubric](../../assessments/module-06-git-github-collaboration-rubric.md)
+
+The assessment is based on demonstrated understanding and evidence, not merely having a GitHub account or copying commands.
+
+## 8. Completion checklist
+
+You are ready to contribute to a shared project when you can independently:
+- explain Git versus GitHub and the purpose of version control;
+- inspect repository status and history;
+- make a focused, meaningful commit;
+- create and switch branches;
+- fetch, pull and push with an explanation of each;
+- open a pull request with a useful description;
+- review another person's change constructively;
+- resolve a simple conflict while preserving both intended changes;
+- identify and remove sensitive data before it is committed;
+- explain how your work can be verified.
+
+## 9. What comes next
+
+Use these skills in later database, web, backend, mobile, security and project modules. Version control is not a one-time topic: use it consistently, practise reviewing changes and revisit the documentation as Git and GitHub evolve.
