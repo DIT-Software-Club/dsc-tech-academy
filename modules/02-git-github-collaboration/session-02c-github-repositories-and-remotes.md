@@ -226,3 +226,9 @@ GitHub hosts remote Git repositories and provides collaboration features. Clonin
 - Cloning a repository: https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository
 - Connecting to GitHub with SSH: https://docs.github.com/en/authentication/connecting-to-github-with-ssh
 - Connecting to GitHub with HTTPS: https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-authentication-to-github
+
+---
+
+## Continue to the next session
+
+You have completed **02C — GitHub Repositories and Remote Synchronization**. Continue your learning in [02D — Branching, Merging and Conflict Resolution](session-02d-branching-merging-conflicts.md). Review the key concepts and complete the practical exercise in this session before moving on.
