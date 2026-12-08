@@ -14,5 +14,6 @@ Concept checks; practical demonstrations; labs; debugging; diagrams and design n
 
 Module rubrics should define observable criteria and weighting before assessment begins.
 
-## Module 01 rubric
+## Published rubrics
 - [Module 01 Assessment Rubric](module-01-assessment-rubric.md): performance descriptors, evidence expectations, oral verification prompts and reassessment guidance.
+- [Module 06 Git and GitHub Collaboration Rubric](module-06-git-github-collaboration-rubric.md): evaluates version-control concepts, local/remote workflows, branching, pull requests, security and communication.
