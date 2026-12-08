@@ -1,8 +1,8 @@
 # Module 02 — Version Control & Collaborative Development with Git and GitHub
 
 **Level:** Beginner to intermediate  
-**Prerequisites:** Basic computer use, files and folders, and introductory programming concepts. No previous Git experience is required.  
-**Position in the roadmap:** Stage 2 — Core Engineering Skills
+**Prerequisites:** Basic computer use and familiarity with files and folders. No previous programming or Git experience is required.  
+**Position in the roadmap:** Stage 1 — Computing and Collaboration Foundations
 
 ## 1. Why this module matters
 
