@@ -7,4 +7,5 @@ Use them to prepare explanations, activities, feedback, reassessment and consist
 ## Available guides and references
 
 - [Module 01 — Computing and Software Development Foundations](module-01-instructor-guide.md)
+- [Module 02 — Version Control and Collaborative Development with Git and GitHub](module-02-instructor-guide.md)
 - [Lesson structure reference for content maintainers](lesson-authoring-reference.md)
