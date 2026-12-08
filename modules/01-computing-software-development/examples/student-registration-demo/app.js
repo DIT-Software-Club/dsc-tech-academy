@@ -7,11 +7,21 @@ const recordsBody = document.querySelector("#records-body");
 const recordCount = document.querySelector("#record-count");
 const clearButton = document.querySelector("#clear-records");
 
+function isValidStudentRecord(value) {
+  return value !== null
+    && typeof value === "object"
+    && !Array.isArray(value)
+    && typeof value.fullName === "string"
+    && typeof value.registrationNumber === "string"
+    && typeof value.programme === "string";
+}
+
 function loadRecords() {
   try {
     const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
-    return Array.isArray(saved) ? saved : [];
+    return Array.isArray(saved) ? saved.filter(isValidStudentRecord) : [];
   } catch {
+    // Malformed or unavailable browser storage must not prevent the page loading.
     return [];
   }
 }
@@ -43,6 +53,7 @@ function renderRecords() {
     [String(index + 1), student.fullName, student.registrationNumber, student.programme]
       .forEach((value) => {
         const cell = document.createElement("td");
+        // textContent treats user input as text rather than executable HTML.
         cell.textContent = value;
         row.append(cell);
       });
@@ -63,7 +74,7 @@ form.addEventListener("submit", (event) => {
   }
 
   const duplicate = students.some((student) =>
-    student.registrationNumber.toLowerCase() === registrationNumber.toLowerCase()
+    student.registrationNumber.trim().toLowerCase() === registrationNumber.toLowerCase()
   );
   if (duplicate) {
     showMessage("That registration number already exists in this browser.", "error");
@@ -71,24 +82,30 @@ form.addEventListener("submit", (event) => {
   }
 
   const student = { fullName, registrationNumber, programme };
-  students.push(student);
+  const updatedStudents = [...students, student];
 
   try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(students));
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(updatedStudents));
   } catch {
-    students.pop();
     showMessage("The browser could not save this record. Check storage settings.", "error");
     return;
   }
 
+  students = updatedStudents;
   renderRecords();
   form.reset();
   showMessage("Registered " + fullName + " successfully.", "success");
 });
 
 clearButton.addEventListener("click", () => {
+  try {
+    localStorage.removeItem(STORAGE_KEY);
+  } catch {
+    showMessage("The browser could not clear saved records. Check storage settings.", "error");
+    return;
+  }
+
   students = [];
-  localStorage.removeItem(STORAGE_KEY);
   renderRecords();
   showMessage("Saved demonstration records cleared from this browser.", "success");
 });
