@@ -188,3 +188,10 @@ If you are in the middle of a merge and decide you need to stop, `git merge --ab
 ## 16. Summary
 
 Branches isolate work; merges integrate it. A conflict means Git needs a human decision. Resolve conflicts by understanding both changes, producing correct combined content, reviewing the diff and testing the result.
+
+## 17. Official documentation
+
+- Git branches: https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell
+- Git merge: https://git-scm.com/docs/git-merge
+- Resolving merge conflicts: https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging
+- Git switch: https://git-scm.com/docs/git-switch
