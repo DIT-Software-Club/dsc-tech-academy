@@ -218,3 +218,11 @@ After work:
 ## 14. Summary
 
 GitHub hosts remote Git repositories and provides collaboration features. Cloning creates a local copy. Remotes connect repositories. Fetch downloads updates for inspection, pull integrates updates and push publishes local commits. Authentication and repository permissions are separate concerns.
+
+## 15. Official documentation
+
+- About repositories: https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories
+- Creating a repository: https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository
+- Cloning a repository: https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository
+- Connecting to GitHub with SSH: https://docs.github.com/en/authentication/connecting-to-github-with-ssh
+- Connecting to GitHub with HTTPS: https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-authentication-to-github
