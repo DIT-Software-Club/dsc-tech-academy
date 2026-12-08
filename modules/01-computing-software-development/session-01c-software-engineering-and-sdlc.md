@@ -199,7 +199,48 @@ This is more testable because the actor, condition and expected behaviour are cl
 
 For performance, do not invent a number. Agree on a target, workload, measurement point and environment with the relevant stakeholders.
 
-### 6.5 Requirement quality checklist
+### 6.5 From a stakeholder need to a testable requirement
+
+A stakeholder usually describes a goal or problem, not a complete technical specification. Requirements engineering turns that need into behaviour that can be discussed, designed and checked.
+
+**Scenario:** A student wants to register for a club event and receive confirmation.
+
+**Step 1 — Record the stakeholder need**
+
+> As a student, I want to register for an event so that the organizer knows I plan to attend.
+
+This is a user-story format. It communicates a user, a desired capability and a reason. It is not yet a complete specification.
+
+**Step 2 — Define observable acceptance criteria**
+
+- The student must be signed in before registering.
+- The event must be open for registration.
+- A student cannot create a duplicate active registration for the same event.
+- A successful registration must be recorded and confirmed to the student.
+- A failed registration must show a useful message and must not be presented as successful.
+
+These criteria describe behaviour that can be tested. Real systems may need additional rules, such as capacity limits, cancellation and waiting lists.
+
+**Step 3 — Write a requirement**
+
+> When an authenticated student submits a valid registration for an event that is open and has available capacity, the system shall create one active registration associated with that student and event, and display a confirmation.
+
+This requirement is more precise because it identifies the actor, conditions, action and expected result.
+
+**Step 4 — Link the requirement to tests**
+
+| Requirement ID | Test ID | Test scenario | Expected result |
+|---|---|---|---|
+| REG-F-01 | REG-T-01 | Signed-in student registers for an open event with capacity. | One active registration is created and confirmation is displayed. |
+| REG-F-01 | REG-T-02 | Student submits the same registration again. | A duplicate active registration is not created. |
+| REG-F-01 | REG-T-03 | Student attempts registration while signed out. | Registration is denied and sign-in is requested. |
+| REG-F-01 | REG-T-04 | Event is closed or has no remaining capacity. | Registration is rejected with a clear explanation. |
+
+This relationship is called **requirements traceability**: you can follow a stakeholder need into requirements, design decisions, implementation work and verification evidence.
+
+**Important:** These are example rules for learning. Confirm actual policies with stakeholders before using them in a real product.
+
+### 6.6 Requirement quality checklist
 
 A good requirement should be:
 - Clear and unambiguous.
@@ -210,7 +251,7 @@ A good requirement should be:
 - Traceable to a stakeholder need.
 - Specific about relevant constraints.
 
-### 6.6 Exercise
+### 6.7 Exercise
 
 Rewrite these vague statements into testable requirements:
 1. “The application must be secure.”
@@ -457,7 +498,7 @@ DevOps is a set of cultural and technical practices that improve collaboration b
 
 DevOps is not merely a software tool or job title.
 
-### 9.6 Comparison
+### 9.6 How iterative and incremental development differ\n\nThese terms are related but describe different dimensions of development:\n\n- **Iterative** describes how a solution is refined through repeated cycles. Each cycle may revisit and improve existing capabilities.\n- **Incremental** describes how the product is delivered in separate additions. Each increment contributes new usable capability.\n\nA team can work iteratively without releasing every cycle to users, and it can deliver increments while also refining earlier work. Many modern teams combine both.\n\n**Example:** A first increment delivers event creation. A later increment adds registration. During both increments, the team may iteratively improve the event form after feedback.\n\n### 9.7 Comparison
 
 | Approach | Main characteristic | Main consideration |
 |---|---|---|
@@ -531,6 +572,28 @@ Example:
 | Status | Not tested until evidence is collected. |
 
 ### 10.8 Test design categories
+
+Test design means selecting inputs, actions and conditions that are likely to reveal defects or demonstrate required behaviour.
+
+- **Normal cases:** valid, expected inputs.
+- **Boundary cases:** values at the edges of allowed ranges.
+- **Invalid cases:** malformed or unacceptable inputs.
+- **Failure cases:** network, storage or dependency problems.
+- **Authorization cases:** actions attempted by users without permission.
+
+**Worked example — event capacity**
+
+Assume an event has a maximum capacity of 30 participants and currently has 29 active registrations.
+
+| Test | Starting condition | Action | Expected result |
+|---|---|---|---|
+| Normal | 29 registrations; event open | Register one eligible student | Registration succeeds; total becomes 30. |
+| Boundary | 30 registrations; event open | Register another student | Registration is rejected; total remains 30. |
+| Invalid | Event identifier does not exist | Submit registration | Request is rejected safely; no registration is created. |
+| Authorization | User is not signed in | Submit registration | Access is denied or sign-in is required. |
+| Failure | Registration service/database unavailable | Submit registration | Clear failure is reported; the system must not falsely confirm success. |
+
+A good test case states its preconditions, action and expected result. Record the actual result only after performing the test. If the environment does not allow a safe test, mark it as not tested and explain why.
 
 - Normal cases: valid expected inputs.
 - Boundary cases: values at the edges of allowed ranges.
