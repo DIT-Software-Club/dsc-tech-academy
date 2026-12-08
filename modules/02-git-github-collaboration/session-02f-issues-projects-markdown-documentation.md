@@ -131,8 +131,6 @@ This is a paragraph.
 
 The example image is included in this module's `images` directory. Use meaningful alternative text and do not add images that expose private information or credentials.
 
-Use meaningful link text and useful image alternative text. Do not add an image that exposes private information or credentials.
-
 ### 7.5 Code
 
 Inline code uses single backticks: `git status`.
