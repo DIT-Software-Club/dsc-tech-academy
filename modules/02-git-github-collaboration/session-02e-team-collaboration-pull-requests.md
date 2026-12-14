@@ -104,6 +104,9 @@ Closes #ISSUE_NUMBER
 
 Replace the placeholder with a real issue number only when one exists.
 
+A repository can provide a reusable pull request template. Inspect the [Campus Event Guide pull request template](examples/campus-event-guide/.github/PULL_REQUEST_TEMPLATE.md) and compare its prompts with the description structure above. A template helps contributors remember important information, but it does not verify that the information is true or that tests passed. You remain responsible for reporting actual verification results.
+
+
 ## 8. Review a pull request
 
 A review is a technical quality activity, not a personal judgement. Inspect:
