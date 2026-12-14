@@ -170,11 +170,11 @@ Use the [Campus Event Guide example](../modules/02-git-github-collaboration/exam
 2. Identify the workflow trigger, job, runner, steps and read-only permission.
 3. Push a feature branch containing a documentation change and open a pull request.
 4. Open the repository's **Actions** tab and inspect the run logs.
-5. In your disposable copy, add trailing whitespace to a Markdown line and push the change.
+5. In your disposable copy, remove one closing triple-backtick fence from a temporary Markdown file and push the change.
 6. Observe the automated check report the file and line.
 7. Remove the trailing whitespace, commit the correction and verify the next run passes.
 
-**Expected result:** you can explain when the workflow runs, what it checks and what a failed check means. The example checks trailing whitespace and balanced fenced code blocks only; it is not a full Markdown linter, test suite or security scanner. If Actions are disabled or unavailable, document the limitation and inspect the workflow file without claiming a run occurred.
+**Expected result:** you can explain when the workflow runs, what it checks and what a failed check means. The example checks trailing tab characters and balanced fenced code blocks only; it is not a full Markdown linter, test suite or security scanner. If Actions are disabled or unavailable, document the limitation and inspect the workflow file without claiming a run occurred.
 
 ## 13. Part H — Security review
 
