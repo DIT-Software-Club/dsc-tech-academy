@@ -122,10 +122,10 @@ This example includes `.github/workflows/markdown-quality.yml`. It runs when cha
 2. Push a documentation change to a feature branch.
 3. Open a pull request and select the **Actions** tab on GitHub.
 4. Inspect the workflow run and read its logs.
-5. Introduce a trailing space in a Markdown file in your disposable copy, push the change and observe the check fail.
+5. In your disposable copy, remove one closing triple-backtick fence from a temporary Markdown file, push the change and observe the check fail. Restore the fence, commit the correction and verify that the check passes.
 6. Remove the trailing space, commit the correction and verify that the check passes.
 
-The workflow checks Markdown whitespace and balanced fenced code blocks. It is a teaching example, not a complete Markdown linter or security scanner. The workflow uses GitHub-hosted runners and requires Actions to be enabled for the training repository. Never add secrets to this workflow.
+The workflow checks for trailing tab characters and balanced fenced code blocks. It deliberately allows Markdown's two-space hard line breaks. It is a teaching example, not a complete Markdown linter or security scanner. The workflow uses GitHub-hosted runners and requires Actions to be enabled for the training repository. Never add secrets to this workflow.
 
 ## Experiment ideas
 - Add a clearly labelled fictional event to **events.md**.
