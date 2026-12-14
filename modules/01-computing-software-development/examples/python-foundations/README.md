@@ -16,7 +16,7 @@ By working through this project, you will practise:
 
 - Python 3.10 or later.
 - A terminal or command prompt.
-- No third-party packages are required.
+- No third-party packages are required. The included `.gitignore` excludes generated Python bytecode and common virtual-environment folders from Git commits.
 
 Check your Python version:
 
