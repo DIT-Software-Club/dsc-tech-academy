@@ -1,0 +1,60 @@
+name: Markdown quality checks
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  markdown-quality:
+    name: Check Markdown formatting
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Check trailing whitespace and fenced code blocks
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import sys
+
+          markdown_files = sorted(Path(".").rglob("*.md"))
+          errors = []
+
+          for path in markdown_files:
+              if ".git" in path.parts:
+                  continue
+
+              text = path.read_text(encoding="utf-8")
+              lines = text.splitlines()
+
+              for number, line in enumerate(lines, start=1):
+                  if line.rstrip(" \t") != line:
+                      errors.append(f"{path}:{number}: trailing whitespace")
+
+              fence_count = sum(
+                  1 for line in lines if line.lstrip().startswith("```")
+              )
+              if fence_count % 2:
+                  errors.append(
+                      f"{path}: unbalanced fenced code block "
+                      f"({fence_count} fence markers)"
+                  )
+
+          if errors:
+              print("\n".join(errors))
+              sys.exit(1)
+
+          print(f"Checked {len(markdown_files)} Markdown files: no issues found.")
+          PY
