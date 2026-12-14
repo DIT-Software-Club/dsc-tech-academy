@@ -24,7 +24,7 @@ def parse_score(raw_score: str) -> float:
     except (TypeError, ValueError) as error:
         raise ValueError("Enter a valid numeric score.") from error
 
-    if not __import__("math").isfinite(score):
+    if not math.isfinite(score):
         raise ValueError("Score must be a finite number.")
 
     if not 0 <= score <= 100:
