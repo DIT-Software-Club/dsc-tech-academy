@@ -23,7 +23,7 @@ jobs:
         with:
           python-version: "3.x"
 
-      - name: Check trailing whitespace and fenced code blocks
+      - name: Check trailing tabs and fenced code blocks
         run: |
           python - <<'PY'
           from pathlib import Path
