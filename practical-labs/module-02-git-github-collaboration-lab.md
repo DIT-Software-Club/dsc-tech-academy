@@ -162,7 +162,7 @@ If you have authorized read access to an organization, inspect:
 
 If you do not have access, use the session explanation and mark the item **not accessible for this exercise**. Never attempt to bypass permissions.
 
-## 12. Part I — Observe an automated repository check
+## 12. Part H — Observe an automated repository check
 
 Use the [Campus Event Guide example](../modules/02-git-github-collaboration/examples/campus-event-guide/README.md) or copy its workflow into your own disposable training repository.
 
@@ -176,7 +176,7 @@ Use the [Campus Event Guide example](../modules/02-git-github-collaboration/exam
 
 **Expected result:** you can explain when the workflow runs, what it checks and what a failed check means. The example checks trailing tab characters and balanced fenced code blocks only; it is not a full Markdown linter, test suite or security scanner. If Actions are disabled or unavailable, document the limitation and inspect the workflow file without claiming a run occurred.
 
-## 13. Part H — Security review
+## 13. Part I — Security review
 
 Check:
 - no real credentials are present;
