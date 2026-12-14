@@ -162,7 +162,21 @@ If you have authorized read access to an organization, inspect:
 
 If you do not have access, use the session explanation and mark the item **not accessible for this exercise**. Never attempt to bypass permissions.
 
-## 12. Part H — Security review
+## 12. Part I — Observe an automated repository check
+
+Use the [Campus Event Guide example](../modules/02-git-github-collaboration/examples/campus-event-guide/README.md) or copy its workflow into your own disposable training repository.
+
+1. Inspect `.github/workflows/markdown-quality.yml`.
+2. Identify the workflow trigger, job, runner, steps and read-only permission.
+3. Push a feature branch containing a documentation change and open a pull request.
+4. Open the repository's **Actions** tab and inspect the run logs.
+5. In your disposable copy, add trailing whitespace to a Markdown line and push the change.
+6. Observe the automated check report the file and line.
+7. Remove the trailing whitespace, commit the correction and verify the next run passes.
+
+**Expected result:** you can explain when the workflow runs, what it checks and what a failed check means. The example checks trailing whitespace and balanced fenced code blocks only; it is not a full Markdown linter, test suite or security scanner. If Actions are disabled or unavailable, document the limitation and inspect the workflow file without claiming a run occurred.
+
+## 13. Part H — Security review
 
 Check:
 - no real credentials are present;
@@ -177,7 +191,7 @@ Check:
 
 If a real credential is accidentally exposed, stop and rotate/revoke it immediately. Do not rely on deleting the file.
 
-## 13. Verification checklist
+## 14. Verification checklist
 
 - [ ] Git version and identity configuration verified.
 - [ ] Local repository initialized and inspected.
@@ -194,8 +208,9 @@ If a real credential is accidentally exposed, stop and rotate/revoke it immediat
 - [ ] Repository settings reviewed.
 - [ ] Organization settings reviewed or marked inaccessible.
 - [ ] Security review completed.
+- [ ] Automated workflow inspected and its actual run result recorded, or its unavailability documented.
 
-## 14. Troubleshooting
+## 15. Troubleshooting
 
 - **Authentication error:** verify HTTPS credential manager or SSH setup using official GitHub documentation.
 - **Permission denied:** confirm that your GitHub account has the required repository role.
@@ -206,6 +221,6 @@ If a real credential is accidentally exposed, stop and rotate/revoke it immediat
 - **Nothing to commit:** inspect status and verify that the intended file was actually changed.
 - **Settings option unavailable:** check your role, repository owner, organization policy, plan and current GitHub documentation. Do not assume the feature is broken.
 
-## 15. Lab report
+## 16. Lab report
 
 Submit the repository URL, commit history, feature branch name, PR link, review summary, conflict-resolution explanation, settings audit table, security checklist and a short reflection. Include command output or screenshots where useful, with personal information and secrets redacted.
