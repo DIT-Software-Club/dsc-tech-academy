@@ -22,6 +22,8 @@ This small project is a practice repository for Module 02. Its purpose is to giv
 - **about.md** — project purpose and scope.
 - **CONTRIBUTING.md** — contribution expectations.
 - **.gitignore** — examples of files that should not be committed.
+- **.github/PULL_REQUEST_TEMPLATE.md** — a reusable structure for PR descriptions.
+- **.github/workflows/markdown-quality.yml** — a basic automated Markdown check.
 
 ## View the page
 Open **index.html** in a browser. No build tools or server are required. Edit **events.md** to practise documentation; the static HTML page is a separate starter page and does not automatically read the Markdown file.
@@ -67,7 +69,7 @@ git commit -m "docs: add campus event details"
 git push -u origin docs/add-event-details
 ~~~
 
-Open a pull request on GitHub from **docs/add-event-details** into **main**. Describe the change, its purpose and how it was checked. Ask a teammate to review it. Address feedback with another commit, then merge according to the team's agreed policy.
+Open a pull request on GitHub from **docs/add-event-details** into **main**. Use the repository's pull request template to describe the purpose, changes and verification. Ask a teammate to review it. Address feedback with another commit, then merge according to the team's agreed policy.
 
 ### 4. Practise a controlled merge conflict
 Only do this in your disposable training repository with a teammate. Each contributor should work in a separate clone of the same remote repository.
