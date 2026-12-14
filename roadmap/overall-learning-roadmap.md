@@ -7,8 +7,8 @@
 
 ## Stage 2 — Programming and core engineering skills
 
-3. Computational thinking and problem-solving: problem decomposition, logic, algorithms, pseudocode, flowcharts, debugging and test-case design.
-4. Programming fundamentals: types, variables, expressions, control flow, functions, modules, errors, input/output and practical implementation.
+3. Computational thinking and problem-solving: extend the introductory algorithm and pseudocode concepts in Module 01 through problem decomposition, abstraction, flowcharts, trace tables, pattern recognition, test-case design and progressively less-defined problems.
+4. Programming fundamentals: build beyond the introductory Python concepts in Module 01 through functions in depth, scope, modules, collections, file input/output, exception handling, modular design, debugging, automated tests and practical implementation. Focus on deeper application rather than repeating introductory syntax, types and control flow.
 5. Data structures and algorithms: complexity, arrays, maps, sets, stacks, queues, trees, graphs, searching and sorting.
 6. Databases: relational modelling, SQL, transactions, indexes, constraints and non-relational concepts.
 7. Software testing and quality: test design, unit/integration/system testing, automation, debugging and quality assurance.
