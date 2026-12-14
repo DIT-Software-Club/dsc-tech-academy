@@ -26,7 +26,7 @@ By the end of this lesson, you should be able to:
 7. Explain sequence, selection and iteration using code examples.
 8. Describe at a high level how source code is executed.
 9. Explain abstraction and identify its benefits and limitations.
-10. Run, modify and test a simple Python program.
+10. Explain how functions help organize reusable behaviour.\n11. Run, modify and test simple Python programs.
 
 ## 3. Prerequisites and preparation
 
@@ -236,6 +236,36 @@ END
 | 7 | Odd | Remainder is 1 |
 | 0 | Even | Zero is divisible by 2 |
 | -4 | Even | Negative integers can also be even |
+
+### 7.4 Represent an algorithm with a flowchart
+
+A **flowchart** is a diagram that represents the steps and decisions in an algorithm. It complements pseudocode: pseudocode describes the steps in structured text, while a flowchart makes the control flow visible.
+
+Common flowchart conventions include:
+
+| Shape | Typical meaning |
+|---|---|
+| Oval or rounded terminator | Start or end |
+| Rectangle | Process or calculation |
+| Parallelogram | Input or output |
+| Diamond | Decision with labelled branches |
+| Arrow | Direction of control flow |
+
+The same even-number algorithm can be represented as:
+
+```mermaid
+flowchart TD
+    A([Start]) --> B[/Read number n/]
+    B --> C{Is n modulo 2 equal to 0?}
+    C -- Yes --> D[/Display "Even"/]
+    C -- No --> E[/Display "Odd"/]
+    D --> F([End])
+    E --> F
+```
+
+Read the diagram from Start, follow each arrow and check that every decision branch reaches an outcome. The diagram is a model of the algorithm; it is not executable Python code.
+
+**Practice:** draw a flowchart for a program that asks for a score, rejects values outside 0–100, and displays whether the score is a pass or fail. Label both branches of every decision and make sure invalid input does not continue to the result step.
 
 ### 7.4 Algorithm versus program
 
