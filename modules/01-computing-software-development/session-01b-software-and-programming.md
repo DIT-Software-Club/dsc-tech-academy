@@ -1404,6 +1404,12 @@ Add a discount amount and calculate the final total. First write the formula in 
 
 Revisit any section you cannot explain without copying the definition.
 
+## 20A. Additional runnable Python practice
+
+After completing the guided shopping-total exercise, work through the [Python Foundations practice project](examples/python-foundations/README.md). It reinforces Python variables, numeric types, functions, selection, input validation and automated tests in one small program.
+
+Run the program, inspect the functions, execute its unit tests and complete at least two experiments. The grade boundaries are fictional and are not an official academic grading scale. Do not submit the example unchanged as your assignment.
+
 ## 20. Summary
 
 Software provides instructions and services that make computing systems useful. Programming turns problem-solving methods into executable instructions. Algorithms describe solution steps, while programs implement those steps in a language. Syntax defines valid structure; semantics explains meaning and behaviour. Variables, types, operators and control structures are fundamental building blocks. Programs are processed by language tools and runtimes, and must be tested to detect syntax, runtime and logic errors. Abstraction helps manage complexity but does not remove underlying limitations.
