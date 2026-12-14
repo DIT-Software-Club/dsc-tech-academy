@@ -267,7 +267,7 @@ Read the diagram from Start, follow each arrow and check that every decision bra
 
 **Practice:** draw a flowchart for a program that asks for a score, rejects values outside 0–100, and displays whether the score is a pass or fail. Label both branches of every decision and make sure invalid input does not continue to the result step.
 
-### 7.4 Algorithm versus program
+### 7.5 Algorithm versus program
 
 | Algorithm | Program |
 |---|---|
@@ -1365,7 +1365,13 @@ Add a discount amount and calculate the final total. First write the formula in 
 
 ---
 
-## 18. Exercises
+## 18. Additional runnable Python practice
+
+After completing the guided shopping-total exercise, work through the [Python Foundations practice project](examples/python-foundations/README.md). It reinforces Python variables, numeric types, functions, selection, input validation and automated tests in one small program.
+
+Run the program, inspect the functions, execute its unit tests and complete at least two experiments. The grade boundaries are fictional and are not an official academic grading scale. Do not submit the example unchanged as your assignment.
+
+## 19. Exercises
 
 ### Foundation
 1. Define software and programming.
@@ -1389,7 +1395,7 @@ Add a discount amount and calculate the final total. First write the formula in 
 
 ---
 
-## 19. Self-assessment
+## 20. Self-assessment
 
 - [ ] I can distinguish system software, application software, development tools and firmware.
 - [ ] I can explain an algorithm and write simple pseudocode.
@@ -1404,17 +1410,11 @@ Add a discount amount and calculate the final total. First write the formula in 
 
 Revisit any section you cannot explain without copying the definition.
 
-## 20A. Additional runnable Python practice
-
-After completing the guided shopping-total exercise, work through the [Python Foundations practice project](examples/python-foundations/README.md). It reinforces Python variables, numeric types, functions, selection, input validation and automated tests in one small program.
-
-Run the program, inspect the functions, execute its unit tests and complete at least two experiments. The grade boundaries are fictional and are not an official academic grading scale. Do not submit the example unchanged as your assignment.
-
-## 20. Summary
+## 21. Summary
 
 Software provides instructions and services that make computing systems useful. Programming turns problem-solving methods into executable instructions. Algorithms describe solution steps, while programs implement those steps in a language. Syntax defines valid structure; semantics explains meaning and behaviour. Variables, types, operators and control structures are fundamental building blocks. Programs are processed by language tools and runtimes, and must be tested to detect syntax, runtime and logic errors. Abstraction helps manage complexity but does not remove underlying limitations.
 
-## 21. Further learning
+## 22. Further learning
 
 - [Python 3 Documentation](https://docs.python.org/3/)
 - [Python Tutorial](https://docs.python.org/3/tutorial/)
