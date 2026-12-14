@@ -94,7 +94,7 @@ Before attempting the practical lab or assignment, work through the [Campus Even
 
 This example provides a small set of real project files for practising the Git and GitHub workflow. It guides you through initializing a repository, making commits, connecting a remote, creating a branch, opening and reviewing a pull request, resolving a controlled merge conflict and inspecting repository settings safely.
 
-Open its HTML page in a browser, then follow the Git workflow using a disposable repository. The example deliberately keeps the application simple because the learning focus is version control and collaboration. It also includes an optional GitHub Actions workflow that checks Markdown files on pushes and pull requests. Use it to observe a basic automated repository check; it does not represent a production event platform.
+Open its HTML page in a browser, then follow the Git workflow using a disposable repository. The example deliberately keeps the application simple because the learning focus is version control and collaboration. The example includes a reusable pull request template and a GitHub Actions workflow that checks Markdown files on pushes and pull requests. Use these to practise consistent PR descriptions and inspect automated feedback. The workflow is a small teaching check, not a full Markdown linter or security scanner; the application itself is not a production event platform.
 
 ## 7. Module practical work
 
