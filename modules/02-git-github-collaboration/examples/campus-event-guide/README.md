@@ -125,7 +125,7 @@ This example includes `.github/workflows/markdown-quality.yml`. It runs when cha
 5. In your disposable copy, remove one closing triple-backtick fence from a temporary Markdown file, push the change and observe the check fail. Restore the fence, commit the correction and verify that the check passes.
 6. Remove the trailing space, commit the correction and verify that the check passes.
 
-The workflow checks for trailing tab characters and balanced fenced code blocks. It deliberately allows Markdown's two-space hard line breaks. It is a teaching example, not a complete Markdown linter or security scanner. The workflow uses GitHub-hosted runners and requires Actions to be enabled for the training repository. Never add secrets to this workflow.
+For GitHub to detect the workflow and pull request template, the contents of this Campus Event Guide folder must be the root of your disposable training repository. If the folder remains nested inside the full academy repository, GitHub will not treat its nested `.github` directory as the repository's workflow directory.\n\nThe workflow checks for trailing tab characters and balanced fenced code blocks. It deliberately allows Markdown's two-space hard line breaks. It is a teaching example, not a complete Markdown linter or security scanner. The example uses version tags for readability; production workflows should follow the repository's security policy, which may require pinning third-party actions to verified full commit SHAs. The workflow uses GitHub-hosted runners and requires Actions to be enabled for the training repository. Never add secrets to this workflow.
 
 ## Experiment ideas
 - Add a clearly labelled fictional event to **events.md**.
