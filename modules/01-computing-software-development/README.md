@@ -56,9 +56,9 @@ Do not move forward simply because you have read a page. Check that you can expl
 
 ## 6. Practical examples and demonstrations
 
-Before attempting the practical lab or assignment, study and run the [Student Registration System example](examples/student-registration-demo/README.md).
+Before attempting the practical lab or assignment, study both guided examples: the [Student Registration System](examples/student-registration-demo/README.md) and the [Python Foundations practice project](examples/python-foundations/README.md).
 
-This example connects Sessions 01A–01C to a small working application. It demonstrates input, processing, output and browser-local storage; introduces HTML, CSS and JavaScript; and gives you a concrete scenario for identifying requirements, implementation choices, tests and limitations.
+The Student Registration System connects Sessions 01A–01C to a small working web application. It demonstrates input, processing, output and browser-local storage; introduces HTML, CSS and JavaScript; and gives you a concrete scenario for identifying requirements, implementation choices, tests and limitations. The Python Foundations project is the primary runnable programming companion for Session 01B. Use it to practise Python variables, functions, conditions, input validation and unit tests. These examples use different technologies for different learning purposes; you are not expected to master web development in this module.
 
 Read its guide, run the application, inspect the source files and complete the experiment questions. The example is a learning reference, not an assignment solution. It is front-end only and does not provide a backend, shared database, authentication or production security.
 
