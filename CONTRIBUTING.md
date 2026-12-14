@@ -22,4 +22,4 @@ Read the relevant module, check for duplication, preserve prerequisites and lear
 5. Open a pull request describing purpose, changes and verification.
 6. Respond constructively to review feedback.
 
-Use the [session template](modules/01-computing-software-development/session-template.md) as a guide. Never commit secrets, private keys, personal data or unauthorized material. Credit sources and collaborators. Follow the [Code of Conduct](CODE_OF_CONDUCT.md).
+Use the published lessons in [Module 01](modules/01-computing-software-development/README.md) and [Module 02](modules/02-git-github-collaboration/README.md) as examples of learner-facing explanations, practical work and navigation. Never commit secrets, private keys, personal data or unauthorized material. Credit sources and collaborators. Follow the [Code of Conduct](CODE_OF_CONDUCT.md).
