@@ -3,6 +3,9 @@
 The grade bands are fictional teaching rules, not an official grading policy.
 """
 
+import math
+
+
 def classify_score(raw_score):
     """Return a grade or a clear validation message."""
     try:
@@ -10,7 +13,7 @@ def classify_score(raw_score):
     except (TypeError, ValueError):
         return "Invalid score: enter a numeric value."
 
-    if score < 0 or score > 100:
+    if not math.isfinite(score) or score < 0 or score > 100:
         return "Invalid score: value must be between 0 and 100."
 
     if score >= 80:
