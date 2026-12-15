@@ -55,6 +55,10 @@ Required: notebook or digital note-taking tool, text editor and a way to draw fl
 - [diagrams.net](https://app.diagrams.net/)
 - [BBC Bitesize — Computational thinking](https://www.bbc.co.uk/bitesize/guides/zp92mp3/revision/1)
 
+## Practical examples and demonstrations
+
+Before the main lab, work through the [Student Grading Example](examples/student-grading/README.md). It shows how a real requirement becomes a problem statement, algorithm, Python implementation and test cases. The code is a learning demonstration, not an official academic grading policy.
+
 ## Practical work and assessment
 - [Module 03 Problem-Solving Lab](../../practical-labs/module-03-computational-thinking-lab.md)
 - [Module 03 Assignment](../../assignments/module-03-problem-solving-assignment.md)
