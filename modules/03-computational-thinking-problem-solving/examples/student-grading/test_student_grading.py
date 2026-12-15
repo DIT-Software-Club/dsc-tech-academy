@@ -35,6 +35,12 @@ class GradeClassificationTests(unittest.TestCase):
     def test_decimal_input(self):
         self.assertEqual(classify_score("79.5"), "B")
 
+    def test_nan_is_rejected(self):
+        self.assertIn("Invalid score", classify_score("nan"))
+
+    def test_infinity_is_rejected(self):
+        self.assertIn("Invalid score", classify_score("inf"))
+
 
 if __name__ == "__main__":
     unittest.main()
