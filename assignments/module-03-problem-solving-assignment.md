@@ -28,7 +28,7 @@ Select student grading, ATM withdrawal decision model, online shopping checkout,
 - Termination and validation explanation (2)
 
 **Part D — Dry runs and testing (25 marks)**
-- Two correct trace tables (8)
+- At least three correct trace tables: normal, boundary and invalid/exceptional cases (8)
 - At least 12 meaningful test cases (9)
 - Normal, boundary, invalid and edge coverage (5)
 - Expected results linked to requirements (3)
