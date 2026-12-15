@@ -77,4 +77,4 @@ Before the main lab, work through the [Student Grading Example](examples/student
 - [ ] I can explain limitations and defend design decisions.
 
 ## What comes next
-Proceed to [Module 04 — Programming Fundamentals](../04-programming-fundamentals/README.md) when published. You will translate well-defined algorithms into maintainable programs using functions, collections, input/output, exceptions, debugging and automated tests.
+The next roadmap topic is Module 04 — Programming Fundamentals. When its materials are published, you will translate well-defined algorithms into maintainable programs using functions, collections, input/output, exceptions, debugging and automated tests.
