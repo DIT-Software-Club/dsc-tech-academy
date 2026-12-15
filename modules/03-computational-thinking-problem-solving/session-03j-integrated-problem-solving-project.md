@@ -199,7 +199,7 @@ For each trace, show:
 
 ### Deliverable 9 — Test-case matrix
 
-Create a test matrix with at least eight meaningful test cases. Include:
+Create a test matrix with at least 12 meaningful test cases, matching the formal assignment requirement. Include:
 - Normal valid input.
 - Lower or upper boundary.
 - Just outside a boundary.
@@ -413,17 +413,15 @@ Give actionable feedback: identify the exact section, explain the issue and sugg
 
 ## 9. Assessment guidance
 
-A suggested 100-mark evaluation structure:
+The project is assessed using the same 100-mark structure as the published assignment and rubric:
 
 | Area | Marks |
 |---|---:|
-| Problem definition, stakeholders and evidence | 15 |
-| Requirements, scope and constraints | 15 |
-| Decomposition and model quality | 15 |
-| Algorithm correctness and completeness | 20 |
-| Pseudocode and flowchart consistency | 10 |
-| Trace tables and test-case quality | 15 |
-| Evaluation, limitations and presentation | 10 |
+| Problem analysis: problem statement, stakeholders, IPO, requirements, scope and constraints | 20 |
+| Computational thinking: decomposition, patterns, abstraction and dependencies | 20 |
+| Algorithm design: preconditions, postconditions, pseudocode, flowchart and termination | 20 |
+| Dry runs and testing: at least three traces, at least 12 test cases and requirement traceability | 25 |
+| Communication and reflection: report, design justification, limitations and risks | 15 |
 | **Total** | **100** |
 
 Quality matters more than document length. A concise, evidence-based and complete solution should score better than a long document containing vague or unsupported claims.
