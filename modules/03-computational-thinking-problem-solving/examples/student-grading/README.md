@@ -11,6 +11,7 @@ Given one numeric score, determine whether it is valid and, if valid, classify i
 - Valid range is inclusive: 0 to 100.
 - 80–100: A; 70–79: B; 60–69: C; 50–59: D; 0–49: F.
 - Non-numeric input is invalid.
+- Non-finite numeric values such as NaN and infinity are invalid.
 - The example does not calculate GPA, weighted marks or official academic results.
 
 ## 3. Decomposition
@@ -44,13 +45,13 @@ From this directory, run:
 
     python student_grading.py
 
-On some systems use python3. Follow the prompts. Try 49, 50, 79, 80, 100, -1, 101 and a non-numeric value.
+On some systems use python3. Follow the prompts. Try 49, 50, 79, 80, 100, -1, 101, a non-numeric value, `nan` and `inf`.
 
 ## 6. Run automated tests
 
     python -m unittest -v
 
-Expected result: all tests pass. If Python is not installed, use the official [Python downloads](https://www.python.org/downloads/) and verify the interpreter command.
+Expected result: all tests pass, including rejection of non-finite numeric input. If Python is not installed, use the official [Python downloads](https://www.python.org/downloads/) and verify the interpreter command.
 
 ## 7. Trace and test
 | Input | Expected result | Reason |
@@ -64,6 +65,8 @@ Expected result: all tests pass. If Python is not installed, use the official [P
 | 100 | A | Highest valid score |
 | 101 | Invalid score | Above maximum |
 | abc | Invalid score | Not numeric |
+| nan | Invalid score | Not a finite number |
+| inf | Invalid score | Not a finite number |
 
 ## 8. Experiments
 1. Change the pass threshold and identify every affected test.
