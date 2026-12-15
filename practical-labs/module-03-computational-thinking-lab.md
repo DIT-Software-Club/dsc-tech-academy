@@ -60,7 +60,7 @@ Break the process into identifying borrower, finding requested copy, checking ac
 - [ ] Decomposition and component contracts
 - [ ] Pattern and abstraction notes
 - [ ] Pseudocode and flowchart
-- [ ] At least two trace tables
+- [ ] At least three trace tables (normal, boundary and invalid/exceptional)
 - [ ] Test matrix with expected results
 - [ ] Limitations and reflection
 
